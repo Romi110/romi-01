@@ -4,7 +4,9 @@
       "mcp__Desktop_Commander__read_multiple_files",
       "Bash(wc -l \"/c/Users/romvp/github/romi-01/knowledge/\"*.md)",
       "Bash(wc -l \"/c/Users/romvp/github/romi-01/prompts/\"*.md)",
-      "Bash(grep -r reading/reading-log /c/Users/romvp/github/romi-01/ --include=*.md)"
+      "Bash(grep -r reading/reading-log /c/Users/romvp/github/romi-01/ --include=*.md)",
+      "PowerShell(Get-ChildItem -Directory | Select-Object -ExpandProperty Name; Write-Output '--- domains missing index.md:'; Get-ChildItem -Directory knowledge | Where-Object { $_.Name -notin @\\('javascripts','stylesheets'\\) -and -not \\(Test-Path \\(Join-Path $_.FullName 'index.md'\\)\\) } | Select-Object -ExpandProperty Name; Write-Output '--- knowledge/hindi:'; Get-ChildItem -Recurse -File knowledge/hindi | Select-Object -ExpandProperty Name; Write-Output '--- catalog lines:'; \\(Get-Content knowledge/CATALOG.md | Measure-Object -Line\\).Lines)",
+      "PowerShell($p = 'knowledge/CATALOG.md'; $c = Get-Content $p -Raw; $c = $c -replace ' \\\\\\(\\\\d+ written · \\\\d+ planned\\\\\\)', ''; Set-Content $p $c -Encoding utf8 -NoNewline; Select-String -Path $p -Pattern '^## ' | ForEach-Object Line)"
     ]
   }
 }

@@ -59,11 +59,11 @@ Folders become sections in the left sidebar automatically — no config needed w
 knowledge/finance/real-estate-basics.md  →  appears under Finance in sidebar
 ```
 
-**New domain folder:** create the folder with at least one `.md` file. Optionally add `index.md` inside it to set the section title and landing page.
+**New domain folder:** create the folder with an `index.md` (required — see the `index.md` rule in `CLAUDE.md`) plus at least one topic file, and add the domain to `nav:` in `mkdocs.yml`.
 
 ```
 knowledge/law/
-├── index.md       # optional: section overview
+├── index.md       # required: domain landing page + topic list
 └── contracts.md
 ```
 
@@ -85,29 +85,12 @@ site_dir: public                                 # build output (git-ignored)
 
 ---
 
-## Adding Hindi content to the site
+## Hindi content
 
-Currently only `knowledge/` is served. To add `hindi/`:
+Two Hindi locations with different roles:
 
-1. Change `docs_dir` in `mkdocs.yml` to `.` (repo root)
-2. Create `.mkdocsignore` at the root:
-
-```
-context/
-goals/
-prompts/
-templates/
-public/
-CLAUDE.md
-DESIGN.md
-IMPROVEMENTS.md
-README.md
-WEBSITE.md
-```
-
-3. Move `knowledge/index.md` → `index.md` at the repo root (new homepage).
-
-Both `knowledge/` and `hindi/` will then appear as top-level sections.
+- `knowledge/hindi/` — published Hindi **translations** of knowledge files. Appears on the site as the Hindi section, like any other domain. New translations go here and get a link line in the domain's `index.md`. Translations are never added to CATALOG.md (see `CLAUDE.md`).
+- `hindi/` (repo root) — translation **tooling**: the canonical reference translation and staged glossary terms. Not published; only `knowledge/` is served.
 
 ---
 
@@ -128,7 +111,7 @@ These are links in **Connections sections pointing to planned but not-yet-writte
 
 | Path | In site? |
 |------|----------|
-| `knowledge/` | Yes |
-| `hindi/` | No (see above) |
+| `knowledge/` (including `knowledge/hindi/`) | Yes |
+| `hindi/` (root translation tooling) | No (see above) |
 | `context/`, `goals/`, `prompts/`, `templates/` | No |
 | Root `.md` files (`CLAUDE.md`, etc.) | No |

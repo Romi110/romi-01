@@ -5,37 +5,43 @@
 
 ---
 
-## Philosophy (10 written · 11 planned)
+## Philosophy
 
-- [x] stoicism
-- [x] zen-buddhism
-- [x] philosophy-traditions-guide
-- [x] core_tenets_of_wisdom
-- [x] stoic-daily-practice
-- [x] decision-making
 - [x] christian-beliefs
+- [x] core_tenets_of_wisdom
+- [x] death-and-impermanence
+- [x] decision-making
+- [x] epictetus-enchiridion
+- [x] epicureanism
+- [x] ethics-frameworks
+- [x] existentialism
+- [x] philosophy/hindu-philosophy
+- [ ] philosophy/logic-and-argumentation — Valid vs. sound arguments, deductive vs. inductive reasoning, common fallacies — the logic branch introduced in philosophy-101, referenced there and in ethics-frameworks but not yet written
+- [x] philosophy-101
+- [x] philosophy/philosophy-of-mind
+- [x] philosophy-reading-list
+- [x] philosophy-traditions-guide
+- [x] philosophy/political-philosophy
+- [x] philosophy/political-realism
+- [ ] reading-bhagavad-gita — Dharma, karma yoga, detachment from outcomes — connects to Stoicism, feeds Roma
 - [ ] reading-meditations — Marcus Aurelius: key passages, themes, how to use it as a daily text
 - [ ] reading-tao-te-ching — Key passages, themes, the Ursula Le Guin translation
+- [x] stoic-daily-practice
+- [x] philosophy/stoic-ruler
+- [x] stoicism
 - [ ] stoicism-x-discipline — Stoicism as the philosophical backbone of building discipline
 - [ ] stoicism-x-farming — Farming as Stoic practice: patience, working with nature, what's in your control
 - [ ] stoicism-x-finance — Enough, temperance, indifferents — Stoic framework for money
-- [ ] reading-bhagavad-gita — Dharma, karma yoga, detachment from outcomes — connects to Stoicism, feeds Roma
 - [ ] virtue-ethics — Aristotle's eudaimonia: flourishing vs Stoic virtue, where the frameworks differ and converge — feeds Roma
-- [ ] epictetus-enchiridion — Reading guide for the Enchiridion: the most practical Stoic text, written in commands not meditations
-- [ ] death-and-impermanence — Cross-tradition: memento mori, Buddhist anicca, Hindu moksha — how each uses death as a practical tool
-- [x] philosophy/political-philosophy
-- [x] philosophy/stoic-ruler
-- [x] philosophy/political-realism
-- [ ] philosophy/hindu-philosophy — The six Darshanas (Vedanta, Samkhya, Nyaya, Yoga, Mimamsa, Vaisheshika): the Indian philosophical tradition that parallels Stoicism and grounds the Gita beyond one text; Indian heritage anchor and Roma feed
-- [ ] philosophy/philosophy-of-mind — Consciousness, the hard problem, dualism vs. physicalism, personal identity — the conceptual foundation beneath epistemology and cognitive-psychology
+- [x] zen-buddhism
 
-## Roma (3 written · 0 planned)
+## Roma
 
 - [x] roma *(active)*
 - [x] sacred-text-plan
 - [x] roma-improvements
 
-## Health (19 written · 14 planned)
+## Health
 
 - [x] fitness-plan
 - [x] mobility-and-flexibility
@@ -71,7 +77,7 @@
 - [ ] health/dental-health — Preventive oral care, cleaning cadence, diet and enamel, fluoride evidence, when to see a dentist vs. wait — absent from the entire wiki despite being a basic health domain
 - [ ] health/skin-care-basics — SPF, actives (retinol, vitamin C, niacinamide), morning vs. evening routine, NJ seasonal adaptation — preventive skin health is late-20s work
 
-## Cooking (13 written · 16 planned)
+## Cooking
 
 - [x] vegetarian-cooking-fundamentals
 - [x] indian-cooking-basics
@@ -103,7 +109,7 @@
 - [ ] kegging-system — Draft beer at home: corny kegs, CO2, regulators, carbonation
 - [ ] sour-beer-production — Kettle souring, Lactobacillus, Brettanomyces, mixed fermentation
 
-## Farming (18 written · 10 planned)
+## Farming
 
 - [x] self-sustainable-farming
 - [x] soil-building
@@ -134,7 +140,7 @@
 - [ ] nj-ecology — Ecosystems, soil types, watersheds, native species — NJ-specific land context
 - [ ] nj-growing-guide — NJ frost dates, zone 7a/7b, Pinelands sandy/acidic soil, what grows well, Atlantic County specifics — the NJ lens missing from all general farming files
 
-## Energy (7 written · 4 planned)
+## Energy
 
 - [x] diy-renewable-energy
 - [x] portable-power-stations
@@ -148,50 +154,9 @@
 - [ ] ev-and-solar — EV as mobile battery, V2H/V2G, charging with solar
 - [x] grid-tie-solar-nj
 
-## Mind (30 written · 10 planned)
+## Mind → see knowledge/mind/CATALOG.md
 
-- [x] daily-foundation
-- [x] building-discipline
-- [x] habit-design
-- [x] identity-and-behavior
-- [x] decision-making
-- [x] mind/power-and-influence
-- [x] mind/statecraft-and-strategy
-- [x] mind/psychology-of-power
-- [x] mind/war-and-military-strategy
-- [x] mind/propaganda-and-mass-persuasion
-- [x] mental-models
-- [x] mind/flow-state
-- [x] systems-thinking
-- [x] reading-deeply
-- [x] psychology/psychology-overview
-- [x] psychology/personality-psychology
-- [x] psychology/social-psychology
-- [x] psychology/behavioral-psychology
-- [x] psychology/cognitive-psychology
-- [x] psychology/attachment-theory
-- [x] psychology/motivation-and-drive
-- [x] meditation-practice
-- [x] cognitive-biases
-- [x] emotional-regulation
-- [x] negotiation-basics
-- [x] emotional-intelligence
-- [x] critical-thinking
-- [x] epistemology
-- [x] rhetoric
-- [x] formal-logic
-- [ ] Bayesian-reasoning — Bayes' theorem in full: prior/posterior math, base rate application, belief updating in practice
-- [ ] mind/information-diet — Curating what information enters your mind: the case against passive news consumption, primary sources vs. commentary, building reading habits that compound rather than degrade
-- [ ] predicate-logic — First-order logic: quantifiers, predicates, multi-variable proofs; extends formal-logic into mathematics and CS foundations
-- [ ] learning-how-to-learn — Memory, spaced repetition, Feynman technique, retrieval practice
-- [ ] journaling-practice — Writing as thinking tool: Stoic evening review, morning pages, prompts that produce insight not just logging
-- [ ] stress-management — Nervous system basics, what works, what's marketing
-- [ ] deep-work — Cal Newport's framework: structuring focused work sessions
-- [ ] attention-management — Physiology of attention, why focus degrades, restoration vs distraction — the foundation deep-work builds on
-- [ ] abnormal-psychology — Mental disorders: what they are, how they develop, everyday manifestation
-- [ ] developmental-psychology — Piaget, Erikson, lifespan development
-
-## Skills (22 written · 11 planned)
+## Skills
 
 - [x] ancient-cooling-methods
 - [x] basic-electrical
@@ -227,7 +192,7 @@
 - [ ] vehicle-diagnostics — Reading OBD-II codes, interpreting a repair estimate, knowing when you're being oversold; extends vehicle-maintenance beyond fluids and tires
 - [ ] water-systems — Well pumps, pressure tanks, water treatment and filtration; NJ-specific (Pinelands acidic water, aquifer quality); prerequisite for rural property ownership
 
-## Writing (8 written · 3 planned)
+## Writing
 
 - [x] story-structure
 - [x] fiction-story-building
@@ -241,7 +206,7 @@
 - [x] worldbuilding-systems
 - [ ] writing-clearly — Clear prose as clear thinking: Orwell's rules, eliminating vagueness
 
-## Geopolitics (16 written · 12 planned)
+## Geopolitics
 
 - [x] us-empire-decline-preparation
 - [x] china-rise
@@ -272,7 +237,7 @@
 - [ ] new-cold-war-blocs — How the world is splitting: US bloc vs China-Russia-Iran axis vs non-aligned Global South
 - [ ] southeast-asia-battleground — ASEAN hedging, South China Sea disputes, Vietnam's emergence, Philippines' return to US alliance
 
-## Economics (12 written · 1 planned)
+## Economics
 
 - [x] economics-overview
 - [x] microeconomics
@@ -288,9 +253,9 @@
 - [x] economics/information-economics
 - [ ] economics/ai-economy-overview — What "AI economy" actually means: productivity gains, winner-take-most dynamics, labor market bifurcation, where new economic value is concentrating — the macro context that makes all the career files legible
 
-## History → see knowledge/history/CATALOG.md (26 written · 8 planned)
+## History → see knowledge/history/CATALOG.md
 
-## Science (6 written · 15 planned)
+## Science
 
 - [x] science-literacy
 - [x] galaxies
@@ -314,7 +279,7 @@
 - [ ] cosmology-basics — Big Bang, CMB, dark energy, expanding universe
 - [ ] black-holes — Formation, types, event horizons, Hawking radiation, recent imaging
 
-## Mathematics (9 written · 0 planned)
+## Mathematics
 
 - [x] math-overview
 - [x] calculus
@@ -326,7 +291,7 @@
 - [x] financial-mathematics
 - [x] mathematical-thinking
 
-## Finance (14 written · 24 planned)
+## Finance
 
 - [x] index-fund-investing
 - [x] tax-optimization
@@ -367,53 +332,9 @@
 - [ ] freelancing-basics — Contracts, pricing, scope, client management
 - [ ] building-in-public — Sharing work to build credibility without performance
 
-## Consumerism (35 written · 8 planned)
+## Consumerism → see knowledge/consumerism/CATALOG.md
 
-- [x] buy-it-for-life
-- [x] considered-luxuries
-- [x] quality-life-upgrades
-- [x] resilience-buying
-- [x] repair-over-replace
-- [x] tools-worth-owning
-- [x] kitchen-equipment-fundamentals
-- [x] home-office-setup
-- [x] everyday-essentials
-- [x] everyday-carry
-- [x] home-gym-essentials
-- [x] outdoor-gear-bifl
-- [x] sleep-environment
-- [x] experiences-over-things
-- [x] fashion-brands
-- [x] consumerism/lab-diamonds
-- [x] consumerism/engagement-ring-guide
-- [x] consumerism/custom-ring-design
-- [x] consumerism/fine-jewelry-fundamentals
-- [ ] total-cost-of-ownership — Cost-per-use calculations, depreciation, repair vs replace math
-- [x] home-appliance-buying
-- [x] kitchen-knife-guide
-- [x] mattress-guide
-- [x] tv-buying-guide
-- [x] watch-basics
-- [x] camera-buying-guide
-- [x] chest-freezer-guide
-- [x] wall-art-and-framing
-- [x] e-reader-guide
-- [x] food-preservation-equipment
-- [x] generator-buying-guide
-- [x] home-water-filtration
-- [ ] car-ownership-costs — True cost breakdown: depreciation, insurance, fuel, maintenance, financing — the math most people skip when they see a monthly payment
-- [ ] audio-equipment — Headphones (open vs closed, planar vs dynamic), DAC/amp basics, what the spend curve looks like
-- [ ] intentional-buying — Need vs want, delay tactics, one-in-one-out rule
-- [ ] product-care-and-maintenance — Cast iron, leather, boots, merino, carbon steel, waxed canvas care
-- [ ] buying-used-and-vintage — eBay, estate sales, Poshmark — finding BIFL-quality secondhand
-- [ ] fragrance-guide — EDT vs EDP, fragrance families, how to sample and evaluate, longevity on skin, building a small intentional collection
-- [ ] home-security-buying — Camera systems (local NVR vs cloud), alarm systems, smart locks, motion lighting — the buying guide for physical home security
-- [x] wardrobe-building
-- [x] fabric-guide
-- [x] fit-and-tailoring
-- [x] laundry-and-stain-care
-
-## Tech (15 written · 22 planned)
+## Tech
 
 - [x] infrastructure/networking-fundamentals
 - [x] infrastructure/homelab-overview
@@ -453,7 +374,7 @@
 - [ ] ai/multimodal-ai — Image, audio, video understanding: what current models can do and practical use cases
 - [ ] ai/rag-and-retrieval — How retrieval-augmented generation works, when to use it, how to build it
 
-## New Jersey (16 written · 12 planned)
+## New Jersey
 
 *NJ-specific files. Finance/tax NJ files live in Finance but are cross-referenced here.*
 
@@ -486,7 +407,7 @@
 - [ ] nj-water-rights — NJ DEP water allocation, permits for irrigation/well use, Pinelands CMP water provisions, aquifer recharge restrictions — prerequisite for farming at scale on NJ rural property
 - [ ] nj-home-and-flood-insurance — NJ coastal flood zones, NFIP vs. private flood, home insurance in a high-wind state, what Atlantic County properties actually need
 
-## Video / Content Creation (8 written · 7 planned)
+## Video / Content Creation
 
 - [x] vlogging-foundations
 - [x] video-editing-basics
@@ -504,7 +425,7 @@
 - [ ] talking-head-setup — Stationary desk filming: 3-point lighting, backdrop, camera placement, teleprompter, stationary mic setup
 - [x] video-workflow
 
-## Art (3 written · 2 planned)
+## Art
 
 - [x] art/visual-art-fundamentals
 - [x] art/drawing-fundamentals
@@ -512,7 +433,7 @@
 - [ ] art/perspective-and-form — 1-point and 2-point perspective, basic 3D form, foreshortening — the spatial drawing foundation drawing-fundamentals sets up but doesn't complete
 - [ ] art/design-fundamentals — typography, layout, visual hierarchy, negative space — bridges fine art and practical communication design; useful for content creation
 
-## Sports (5 written · 1 planned)
+## Sports
 
 - [x] sports/basketball
 - [x] sports/offensive-fundamentals
@@ -521,7 +442,7 @@
 - [ ] sports/basketball-iq — Court vision, reading defenses, decision-making speed, and understanding the game at a higher level
 - [x] sports/strength-and-conditioning
 
-## Outdoors (1 written · 4 planned)
+## Outdoors
 
 - [x] outdoors/nj-trails-and-parks
 - [ ] outdoors/wilderness-camping — gear, site selection, Leave No Trace, fire starting, shelter, water treatment — practical field skills distinct from emergency-preparedness
@@ -529,7 +450,7 @@
 - [ ] outdoors/nature-observation — weather reading, animal tracking, plant and tree ID, situational awareness in the field — connects to foraging, farming, and Pinelands ecology
 - [ ] outdoors/nj-fishing — Freshwater vs. saltwater licenses, NJ seasons and size limits, Pinelands species (trout, bass, pickerel), surf fishing basics — self-reliance food system, NJ-specific
 
-## Travel (7 written · 0 planned)
+## Travel
 
 - [x] trip-planning
 - [x] chicago
@@ -539,26 +460,26 @@
 - [x] travel-tech
 - [x] travel-gear
 
-## Manga (2 written · 0 planned)
+## Manga
 
 - [x] manga/one-piece-arcs
 - [x] manga/one-piece-ending-theory
 
-## Design (0 written · 4 planned)
+## Design
 
 - [ ] design-systems — tokens, components, documentation — the software engineering of design
 - [ ] product-design-thinking — jobs to be done, design sprints, how designers frame problems
 - [ ] typography — type classification, pairing, legibility, scale — crosses into content creation and fine print
 - [ ] ui-ux-design — user research, wireframing, prototyping, Figma — the design discipline closest to engineering
 
-## Movement (3 written · 1 planned)
+## Movement
 
 - [x] boxing-fundamentals
 - [x] qigong-basics
 - [x] yoga-fundamentals
 - [ ] bouldering-and-climbing — technique, grades, finger strength, mental game; high alignment with self-reliance and NJ gym/outdoor access
 
-## Relationships (0 written · 7 planned)
+## Relationships
 
 - [ ] communication-fundamentals — Gottman research, bids for connection, repair attempts, four horsemen
 - [ ] community-building — local community, neighborhood, shared projects, why it's worth investing in
@@ -568,7 +489,7 @@
 - [ ] partnership-and-shared-goals — Aligning on finances, lifestyle, decisions with different wiring
 - [ ] social-circle-design — intentional friendships, pruning, investing in connections, quality over volume
 
-## Meta (7 written · 2 planned)
+## Meta
 
 - [x] using-this-system
 - [x] vscode-claude-workflow

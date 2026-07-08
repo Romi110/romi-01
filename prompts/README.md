@@ -17,12 +17,6 @@ Reusable prompt files for Claude. Reference with `@prompts/filename.md` in VS Co
 |--------|-------------|------|
 | **Sacred Text Tenet** | Write one tenet for `roma.md` | `sacred-text-tenet.md` |
 
-## Health
-
-| Prompt | When to Use | File |
-|--------|-------------|------|
-| **Fitness Plan** | Building or adjusting your workout routine | `fitness-plan.md` |
-
 ## Language
 
 | Prompt | When to Use | File |

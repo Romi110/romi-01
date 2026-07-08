@@ -15,6 +15,8 @@
 ```
 romi-01/
 ├── CLAUDE.md                        # This file — AI assistant guide
+├── DESIGN.md                        # System architecture reference for AI agents
+├── README.md                        # Repo overview
 ├── WEBSITE.md                       # Website operations guide (MkDocs + GitHub Pages)
 ├── IMPROVEMENTS.md                  # Planned features and enhancements
 ├── mkdocs.yml                       # MkDocs site configuration
@@ -29,11 +31,12 @@ romi-01/
 ├── goals/
 │   └── 2026-goals.md               # Annual goals + monthly skill focus tracker
 ├── knowledge/                       # Wiki-style knowledge base (also the MkDocs source)
-│   ├── CATALOG.md                   # What exists + what's planned (single map file)
+│   ├── CATALOG.md                   # What exists + what's planned (large domains point to sub-catalogs)
 │   ├── index.md                     # Website homepage (animated topic loop)
 │   ├── tags.md                      # Auto-populated tag index for the site
 │   ├── javascripts/ticker.js        # Homepage scroll animation
 │   ├── stylesheets/extra.css        # Theme overrides (dark mode colors)
+│   ├── hindi/                       # Published Hindi translations of knowledge files (never cataloged)
 │   ├── [domain]/
 │   │   ├── index.md                 # REQUIRED — domain landing page + topic list
 │   │   └── [topic].md
@@ -60,7 +63,6 @@ romi-01/
 | `translate.md` | Translate knowledge files into a target language; for Hindi reads style guide + glossary first |
 | `update-glossary.md` | Process `hindi/context/pending-terms.md` — resolve staged terms and merge into the canonical glossary |
 | `sacred-text-tenet.md` | Writing sessions for roma.md |
-| `fitness-plan.md` | Build or adjust workout routine |
 | `reorganize.md` | Move files to better folders, update all links and CATALOG.md |
 | `sync-docs.md` | Audit and update all docs for consistency |
 
@@ -131,6 +133,9 @@ Follow these without being asked.
 **CATALOG.md format:**
 - `[x]` entries: topic name only, no description. The file is the reference.
 - `[ ]` entries: topic name + one-line description. That's all — no more.
+- Domain headers are bare (`## Domain`) — never add written/planned counts or other rollups. The checkboxes are the source of truth.
+
+**Translations are never cataloged:** `knowledge/hindi/` holds published Hindi translations of existing knowledge files. Translations are mirrors, not new knowledge — they get no CATALOG.md section and no `[x]` entries. The domain's `index.md` is their only listing.
 
 **File size:** If a file needs more than ~8 sections or exceeds ~1500 words, it's trying to be two files. Split off a sub-topic, add it as `[ ]` in CATALOG.md, and keep the parent file focused.
 
@@ -151,7 +156,7 @@ Follow these without being asked.
 - Sub-folders never nest. `health/hair/file.md` is valid. `health/hair/ayurveda/file.md` is not.
 
 **Domain sub-catalogs (trigger at 25+ written files):**
-- When any domain reaches 25+ written files, split it: create `knowledge/[domain]/CATALOG.md` and replace that domain's section in the main CATALOG.md with a single pointer line: `## Domain → see knowledge/[domain]/CATALOG.md (N written, N planned)`
+- When any domain reaches 25+ written files, split it: create `knowledge/[domain]/CATALOG.md` and replace that domain's section in the main CATALOG.md with a single pointer line: `## Domain → see knowledge/[domain]/CATALOG.md`
 - When the main CATALOG.md exceeds 300 lines, the above split is mandatory before adding new entries to that domain.
 - A domain sub-catalog lists all entries flat, including sub-folder files by path prefix. It never points to further catalogs.
 
