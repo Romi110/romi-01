@@ -158,6 +158,8 @@ For someone with Indian heritage who wants to understand the country beyond fami
 - [us-empire-decline-preparation.md](us-empire-decline-preparation.md) — US reorientation toward India is part of managing relative decline; the two stories connect
 - [demographics-and-power.md](demographics-and-power.md) — covers India's demographic trajectory in the context of other major countries; India's median age advantage vs China is covered there
 - [reserve-currency-history.md](reserve-currency-history.md) — India is a key player in the de-dollarization story: BRICS membership, rupee trade settlement attempts, but also deeply dependent on dollar-denominated oil
+- [new-cold-war-blocs.md](new-cold-war-blocs.md) — India's Non-Aligned Movement heritage is the clearest articulated version of the non-aligned middle's multi-alignment strategy
+- [southeast-asia-battleground.md](southeast-asia-battleground.md) — Vietnam and Indonesia run comparable hedging strategies in the same non-aligned category as India
 
 ---
 

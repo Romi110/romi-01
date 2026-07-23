@@ -2,7 +2,9 @@
 
 Power, diplomacy, intelligence, conflict, US-China.
 
+- [CBDCs And Financial Control](cbdcs-and-financial-control.md)
 - [China Rise](china-rise.md)
+- [Cyberwarfare And Critical Infrastructure](cyberwarfare-infrastructure.md)
 - [Demographics And Power](demographics-and-power.md)
 - [Diplomatic Statecraft](diplomatic-statecraft.md)
 - [Dollar Weaponization](dollar-weaponization.md)
@@ -13,7 +15,11 @@ Power, diplomacy, intelligence, conflict, US-China.
 - [How Government Works](how-government-works.md)
 - [India Rise](india-rise.md)
 - [Intelligence And Power](intelligence-and-power.md)
+- [Japan's Strategic Pivot](japan-strategic-pivot.md)
+- [The New Cold War Blocs](new-cold-war-blocs.md)
+- [Nuclear Proliferation](nuclear-proliferation.md)
 - [Reserve Currency History](reserve-currency-history.md)
+- [Southeast Asia: The Battleground](southeast-asia-battleground.md)
 - [Supply Chain Resilience](supply-chain-resilience.md)
 - [Taiwan Strait](taiwan-strait.md)
 - [Us Empire Decline Preparation](us-empire-decline-preparation.md)

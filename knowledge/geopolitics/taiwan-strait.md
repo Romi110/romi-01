@@ -126,6 +126,13 @@ For understanding this issue, not as a spectator:
 
 For personal preparation: the supply chain resilience file ([supply-chain-resilience](supply-chain-resilience.md)) covers the practical steps. A Taiwan conflict scenario is the highest-severity version of what that file prepares for.
 
+## Connections
+
+- [japan-strategic-pivot.md](japan-strategic-pivot.md) — Japan's exposure as the most vulnerable US ally, and the rearmament that's followed, expanded in depth
+- [nuclear-proliferation.md](nuclear-proliferation.md) — the nuclear dimension constraining a direct US-China confrontation, covered further there
+- [southeast-asia-battleground.md](southeast-asia-battleground.md) — the Philippines' base-access reversal under Marcos, relevant to US positioning for a Taiwan contingency
+- [cyberwarfare-infrastructure.md](cyberwarfare-infrastructure.md) — pre-positioned cyber access in Guam and the continental US is assessed as preparation for exactly this scenario
+
 ---
 
 ## Common Mistakes

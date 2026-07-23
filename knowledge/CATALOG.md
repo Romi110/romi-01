@@ -230,12 +230,12 @@
 - [ ] middle-east-instability — Israel-Iran-Saudi triangle, petrodollar erosion, post-US withdrawal power vacuum
 - [ ] africa-century — Population trajectory to 2.5B, resource wealth, China BRI in Africa, lithium/cobalt competition
 - [ ] latin-america-resources — Lithium triangle, copper, nearshoring opportunity, resource nationalism, Mexico as manufacturing alternative
-- [ ] nuclear-proliferation — Iran near-nuclear, Saudi escalation intent, North Korea's advancing arsenal, NPT erosion
-- [ ] cbdcs-and-financial-control — 130+ countries developing CBDCs, China's digital yuan, surveillance implications, sanctions evasion
-- [ ] japan-strategic-pivot — Japan's rearmament, defense spending surge, constitutional revision, Indo-Pacific role
-- [ ] cyberwarfare-infrastructure — Volt Typhoon, state-sponsored attacks on grids/water/finance, how this changes conflict calculus
-- [ ] new-cold-war-blocs — How the world is splitting: US bloc vs China-Russia-Iran axis vs non-aligned Global South
-- [ ] southeast-asia-battleground — ASEAN hedging, South China Sea disputes, Vietnam's emergence, Philippines' return to US alliance
+- [x] nuclear-proliferation
+- [x] cbdcs-and-financial-control
+- [x] japan-strategic-pivot
+- [x] cyberwarfare-infrastructure
+- [x] new-cold-war-blocs
+- [x] southeast-asia-battleground
 
 ## Economics
 
@@ -436,7 +436,10 @@
 ## Sports
 
 - [x] sports/basketball
+- [ ] sports/bike-maintenance-basics — Flats, chain care, brake and derailleur adjustment, seasonal tune-up: the self-reliance skill layer under owning a bike, parallel to vehicle-maintenance-basics
+- [x] sports/cycling
 - [x] sports/offensive-fundamentals
+- [x] sports/road-vs-gravel-vs-mountain-bikes
 - [x] sports/defensive-fundamentals
 - [x] sports/skill-development
 - [ ] sports/basketball-iq — Court vision, reading defenses, decision-making speed, and understanding the game at a higher level

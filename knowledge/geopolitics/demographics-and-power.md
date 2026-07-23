@@ -144,6 +144,7 @@ Countries that figure out immigration — attracting workers, integrating them, 
 - [china-rise.md](china-rise.md) — China's demographic cliff (working-age population peaked 2011, aging crisis) is central to understanding limits on its rise
 - [us-empire-decline-preparation.md](us-empire-decline-preparation.md) — Demographics is one of the structural factors in US relative decline analysis
 - [history-mental-models.md](../history/history-mental-models.md) — Population pressure patterns (Peter Turchin's elite overproduction, youth bulges and instability) are historical recurring dynamics
+- [japan-strategic-pivot.md](japan-strategic-pivot.md) — Japan's population decline, covered here as the demographic "preview," is also the hard constraint on its military rearmament
 
 ## Status
 - [x] Initial file written

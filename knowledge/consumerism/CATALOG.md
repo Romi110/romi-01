@@ -48,3 +48,4 @@
 - [x] fabric-guide
 - [x] fit-and-tailoring
 - [x] laundry-and-stain-care
+- [x] base-layers-and-underwear

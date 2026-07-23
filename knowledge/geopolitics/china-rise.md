@@ -129,6 +129,8 @@ Since roughly 2018 (Trump tariffs) through the current period, the US and China 
 - [geopolitics/reserve-currency-history.md](reserve-currency-history.md) — China's de-dollarization effort is an attempt to accelerate the reserve currency transition
 - [geopolitics/supply-chain-resilience.md](supply-chain-resilience.md) — China manufacturing dependency is the core supply chain vulnerability
 - [history/economic-history.md](../history/economic-history.md) — the petrodollar and Bretton Woods context for understanding why China's currency ambitions are constrained
+- [new-cold-war-blocs.md](new-cold-war-blocs.md) — China's role as the anchor of the CRINK axis, and why that axis is convenience rather than a coherent alliance
+- [cbdcs-and-financial-control.md](cbdcs-and-financial-control.md) — the digital yuan and mBridge as the financial infrastructure layer of China's de-dollarization ambitions
 
 ## Status
 - [x] Initial file written

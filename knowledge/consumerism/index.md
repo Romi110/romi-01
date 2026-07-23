@@ -2,6 +2,7 @@
 
 Quality purchases, repair over replace, everyday carry.
 
+- [Base Layers And Underwear](base-layers-and-underwear.md)
 - [Buy It For Life](buy-it-for-life.md)
 - [Camera Buying Guide](camera-buying-guide.md)
 - [Chest Freezer Guide](chest-freezer-guide.md)

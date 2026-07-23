@@ -209,6 +209,8 @@ Practical community building:
 - [finance/tax-optimization.md](../finance/tax-optimization.md) — tax-advantaged accounts remain valuable even in inflationary environments; Roth accounts particularly useful if tax rates rise
 - [civics/local-politics-civic-involvement.md](../nj/local-politics-civic-involvement.md) — local government is where resilience infrastructure is actually built; community-level engagement is the most actionable preparation
 - [philosophy/stoicism.md](../philosophy/stoicism.md) — the dichotomy of control is the philosophical frame for this entire topic: respond to macro forces by controlling what's within your reach
+- [new-cold-war-blocs.md](new-cold-war-blocs.md) — the bloc framework this file's decline analysis sits within; US relative decline is one side of a larger reordering
+- [nuclear-proliferation.md](nuclear-proliferation.md) — applies this file's discipline of weighing real risk against dramatic scenarios to nuclear proliferation specifically
 
 ## Status
 - [x] Initial file written

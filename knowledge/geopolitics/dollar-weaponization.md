@@ -146,6 +146,7 @@ For personal financial positioning:
 - [china-rise.md](china-rise.md) — China's CIPS, digital yuan, and bilateral currency agreements are the primary alternative infrastructure being built
 - [us-empire-decline-preparation.md](us-empire-decline-preparation.md) — dollar erosion is one of the core mechanisms of US decline; the preparation recommendations overlap
 - [global-debt-crisis.md](global-debt-crisis.md) — US fiscal trajectory and de-dollarization reinforce each other; declining foreign Treasury demand raises borrowing costs
+- [cbdcs-and-financial-control.md](cbdcs-and-financial-control.md) — the deep-dive on CBDCs and mBridge, the payment infrastructure enabling the cross-border settlement this file references at overview depth
 
 ---
 

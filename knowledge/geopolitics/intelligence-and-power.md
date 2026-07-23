@@ -145,7 +145,7 @@ The best introduction to intelligence as a discipline is not textbooks but prima
 
 - [dollar-weaponization.md](./dollar-weaponization.md) — financial intelligence and sanctions are an extension of state information power into the economic domain; the SWIFT system is partially a signals intelligence asset
 - [us-empire-decline-preparation.md](./us-empire-decline-preparation.md) — the intelligence apparatus is part of what sustains US power projection; its degradation or politicization affects US capacity
-- [cyberwarfare-infrastructure.md](./cyberwarfare-infrastructure.md) — planned; cyber operations are now the primary covert action tool and a major collection method; this file covers the physical infrastructure layer
+- [cyberwarfare-infrastructure.md](./cyberwarfare-infrastructure.md) — cyber operations are now the primary covert action tool and a major collection method; this file covers the physical infrastructure layer
 - [technology-cold-war.md](./technology-cold-war.md) — planned; semiconductor export controls and data sovereignty are intelligence-driven policies aimed at denying China the hardware base for surveillance and AI
 
 ## Status
