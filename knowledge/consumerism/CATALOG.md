@@ -7,6 +7,7 @@
 
 - [x] buy-it-for-life
 - [x] considered-luxuries
+- [x] consumerism-vs-health
 - [x] quality-life-upgrades
 - [x] resilience-buying
 - [x] repair-over-replace
@@ -32,6 +33,11 @@
 - [x] watch-basics
 - [x] camera-buying-guide
 - [x] chest-freezer-guide
+- [x] walking-shoe-guide
+- [x] insoles-and-orthotics-guide
+- [x] backpack-guide
+- [x] eyewear-guide
+- [x] compression-and-recovery-wear
 - [x] wall-art-and-framing
 - [x] e-reader-guide
 - [x] food-preservation-equipment
@@ -44,6 +50,10 @@
 - [ ] buying-used-and-vintage — eBay, estate sales, Poshmark — finding BIFL-quality secondhand
 - [ ] fragrance-guide — EDT vs EDP, fragrance families, how to sample and evaluate, longevity on skin, building a small intentional collection
 - [ ] home-security-buying — Camera systems (local NVR vs cloud), alarm systems, smart locks, motion lighting — the buying guide for physical home security
+- [ ] bike-fit-and-saddle-guide — Saddle selection, frame/stem sizing, contact-point adjustment for comfort and injury prevention — the walking-shoe-guide pattern applied to cycling, connects to sports/cycling
+- [ ] hearing-protection-guide — Earplugs and earmuffs for lawn equipment, shooting, and loud environments — NRR ratings, when foam vs electronic muffs, an unaddressed health-support gap
+- [ ] sock-guide — Moisture-wicking, blister prevention, merino vs synthetic, cushioning zones for daily and hiking use — distinct from compression-and-recovery-wear's circulatory focus
+- [ ] posture-corrector-guide — What the evidence actually shows on wearable posture devices vs. active mobility/strength work — an evidence-vs-marketing companion to compression-and-recovery-wear
 - [x] wardrobe-building
 - [x] fabric-guide
 - [x] fit-and-tailoring
