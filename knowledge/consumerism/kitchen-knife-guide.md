@@ -102,7 +102,7 @@ Japanese knives are an excellent used buy — unlike appliances, they don't wear
 
 **The knife you need**: for vegetarian cooking with significant vegetable prep — gyuto (or santoku) + nakiri + petty covers 99% of tasks. Add a bread knife (serrated, any decent brand) for bread. Stop there. A fifth knife is diminishing returns unless a specific task consistently demands it.
 
-**Sharpening skill matters more than knife price**: a $100 knife maintained on a whetstone outperforms a $400 knife used dull. Buying up the price tier before learning to sharpen is backwards. [Knife sharpening](../cooking/knife-sharpening.md) is the prerequisite investment. *(planned)*
+**Sharpening skill matters more than knife price**: a $100 knife maintained on a whetstone outperforms a $400 knife used dull. Buying up the price tier before learning to sharpen is backwards. [Knife sharpening](../cooking/knife-sharpening.md) is the prerequisite investment.
 
 **Handle replacement on wa-handle knives**: wa handles are designed to be replaceable. A beautiful blade with a cracked or worn magnolia handle can be re-handled for $30–60 by a knife sharpener or by buying a replacement handle.
 
@@ -143,7 +143,7 @@ Japanese knives are an excellent used buy — unlike appliances, they don't wear
 ## Connections
 
 - [consumerism/kitchen-equipment-fundamentals.md](kitchen-equipment-fundamentals.md) — the starting knife recommendation and general kitchen equipment hierarchy; this file goes deeper on knife-specific territory
-- [cooking/knife-sharpening.md](../cooking/knife-sharpening.md) — whetstone technique: the skill that determines how much your knife investment actually produces *(planned)*
+- [cooking/knife-sharpening.md](../cooking/knife-sharpening.md) — whetstone technique: the skill that determines how much your knife investment actually produces
 - [consumerism/buy-it-for-life.md](buy-it-for-life.md) — a $200–400 Japanese knife maintained well is a genuine BIFL purchase; the framework applies directly
 
 ---

@@ -93,13 +93,13 @@
 - [x] kitchen-budgeting
 - [x] homemade-extracts
 - [x] infusion-bases
-- [ ] knife-sharpening — Whetstones, honing, maintenance
-- [ ] pressure-cooking — Instant Pot / stovetop: dal in 15 min, legumes without soaking, stock — practical time compression for vegetarian cooking
-- [ ] sourdough-bread — Starter maintenance, hydration, bulk fermentation, scoring, baking — foundational scratch skill
-- [ ] baking-fundamentals — Gluten development, leavening agents (yeast/baking soda/powder), fat function, ratios — the science that makes all baking recipes legible; foundation for sourdough
-- [ ] vegetable-cookery — Roasting, braising, charring, blanching, raw prep, pickling — getting maximum flavor from vegetables; the core skill of vegetarian cooking
-- [ ] dairy-ferments — Yogurt, paneer, labneh, ghee, cultured butter from scratch — Indian vegetarian staples; bridges cooking and fermentation
-- [ ] spice-pantry — Buying whole vs. ground, toasting, grinding, storing, shelf life, building a functional spice system — distinct from spice usage (covered in indian-cooking-basics)
+- [x] knife-sharpening
+- [x] pressure-cooking
+- [x] sourdough-bread
+- [x] baking-fundamentals
+- [x] vegetable-cookery
+- [x] dairy-ferments
+- [x] spice-pantry
 - [ ] pasta-from-scratch — Fresh egg pasta, shapes, pairing sauces — cooking-from-scratch covers doughs broadly; pasta earns its own depth
 - [ ] wok-cooking — High-heat technique, seasoning a wok, vegetable stir-fry, rice dishes — a distinct technique set that transforms vegetable cooking
 - [ ] indian-regional-cooking — South Indian (dosa, sambhar, rasam), Gujarati (thali, dhokla), Bengali (mishti, mustard-forward) — depth beyond the northern basics
