@@ -5,6 +5,7 @@ Investing, taxes, estate planning, insurance, wealth strategy.
 - [Asset Protection](asset-protection.md)
 - [Building Generational Wealth](building-generational-wealth.md)
 - [Credit Cards](credit-cards.md)
+- [Dividend Growth Investing](dividend-growth-investing.md)
 - [Estate Planning Basics](estate-planning-basics.md)
 - [Family Wealth Strategy](family-wealth-strategy.md)
 - [Index Fund Investing](index-fund-investing.md)

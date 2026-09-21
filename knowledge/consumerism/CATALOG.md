@@ -25,6 +25,7 @@
 - [x] engagement-ring-guide
 - [x] custom-ring-design
 - [x] fine-jewelry-fundamentals
+- [x] designer-handbags
 - [ ] total-cost-of-ownership — Cost-per-use calculations, depreciation, repair vs replace math
 - [x] home-appliance-buying
 - [x] kitchen-knife-guide

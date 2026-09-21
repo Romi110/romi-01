@@ -13,6 +13,7 @@ Woodworking, blacksmithing, sewing, pest control, legal literacy.
 - [Drywall And Patching](drywall-and-patching.md)
 - [Emergency Preparedness](emergency-preparedness.md)
 - [First Aid Basics](first-aid-basics.md)
+- [Fly Control](fly-control.md)
 - [Home Repair Basics](home-repair-basics.md)
 - [Household Pest Control](household-pest-control.md)
 - [Land Navigation](land-navigation.md)

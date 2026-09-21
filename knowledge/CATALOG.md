@@ -164,6 +164,7 @@
 - [x] drywall-and-patching
 - [x] emergency-preparedness
 - [x] first-aid-basics
+- [x] fly-control
 - [x] home-repair-basics
 - [x] land-navigation
 - [x] oil-and-fluids
@@ -306,6 +307,7 @@
 - [x] side-projects-to-income
 - [x] starting-your-own-business
 - [x] credit-cards
+- [x] dividend-growth-investing
 - [ ] personal-finance-basics — Budgeting, net worth, the order of operations for money
 - [ ] bank-accounts — Checking, HYSA, money market: which banks, what rates, where to park each dollar — the account layer under every other financial file
 - [ ] health-insurance-selection — HMO vs PPO vs HDHP, HSA math, choosing a plan during open enrollment, marketplace vs employer plan — the decision framework insurance-basics doesn't cover
@@ -441,6 +443,12 @@
 - [x] sports/offensive-fundamentals
 - [x] sports/road-vs-gravel-vs-mountain-bikes
 - [x] sports/defensive-fundamentals
+- [x] sports/football-analytics
+- [x] sports/football-defense
+- [x] sports/football-offense
+- [x] sports/football-scheme-history
+- [x] sports/football
+- [x] sports/football-special-teams
 - [x] sports/skill-development
 - [ ] sports/basketball-iq — Court vision, reading defenses, decision-making speed, and understanding the game at a higher level
 - [x] sports/strength-and-conditioning

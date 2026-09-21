@@ -11,6 +11,7 @@ Quality purchases, repair over replace, everyday carry.
 - [Considered Luxuries](considered-luxuries.md)
 - [Consumerism vs. Health](consumerism-vs-health.md)
 - [Custom Ring Design](custom-ring-design.md)
+- [Designer Handbags](designer-handbags.md)
 - [E-Reader Guide](e-reader-guide.md)
 - [Engagement Ring Guide](engagement-ring-guide.md)
 - [Everyday Carry](everyday-carry.md)
