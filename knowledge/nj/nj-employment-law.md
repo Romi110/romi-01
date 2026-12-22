@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Employment Law
 *The laws NJ employers get burned on — what you must know before hiring anyone in New Jersey*
 

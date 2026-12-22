@@ -171,9 +171,9 @@ See [hydroponics-lighting.md](hydroponics-lighting.md) for the full breakdown.
 
 ## Connections
 
-- [self-sustainable-farming.md](self-sustainable-farming.md) — hydroponics extends the soil-based farming system indoors; the two complement rather than replace each other
-- [season-extension.md](season-extension.md) — season extension outdoors and indoor hydroponics are both solutions to the same problem: the NJ winter gap
-- [crop-planning.md](crop-planning.md) — the same crops you'd grow in beds (lettuce, herbs, spinach) are the easiest hydro crops; succession planting applies
+- [self-sustainable-farming.md](../self-sustainable-farming.md) — hydroponics extends the soil-based farming system indoors; the two complement rather than replace each other
+- [season-extension.md](../season-extension.md) — season extension outdoors and indoor hydroponics are both solutions to the same problem: the NJ winter gap
+- [crop-planning.md](../crop-planning.md) — the same crops you'd grow in beds (lettuce, herbs, spinach) are the easiest hydro crops; succession planting applies
 
 ---
 

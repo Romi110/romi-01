@@ -154,8 +154,8 @@ In self-knowledge: watch for your own post-hoc rationalizations. If you catch yo
 
 - [psychology/personality-psychology.md](personality-psychology.md) — personality sets the range of behavior; situation determines where in that range someone operates on a given day
 - [psychology/behavioral-psychology.md](behavioral-psychology.md) — social reinforcement is a major mechanism in conditioning — approval, belonging, and status operate as powerful rewards
-- [mind/mental-models.md](../mind/mental-models.md) — survivorship bias, map vs. territory, and second-order thinking all apply to reading social dynamics accurately
-- [mind/decision-making.md](../mind/decision-making.md) — group settings distort individual decision-making in predictable ways covered here
+- [mind/mental-models.md](../mental-models.md) — survivorship bias, map vs. territory, and second-order thinking all apply to reading social dynamics accurately
+- [mind/decision-making.md](../decision-making.md) — group settings distort individual decision-making in predictable ways covered here
 
 ## Status
 - [x] Initial file written

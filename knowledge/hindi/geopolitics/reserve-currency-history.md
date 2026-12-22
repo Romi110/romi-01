@@ -148,10 +148,10 @@ Ray Dalio के शोध (*The Changing World Order*) में एक सु�
 
 ## संबंध
 
-- [geopolitics/us-empire-decline-preparation.md](us-empire-decline-preparation.md) — रिज़र्व मुद्रा इतिहास उस फ़ाइल में तैयारी की सिफारिशों का विश्लेषणात्मक आधार है
-- [geopolitics/china-rise.md](china-rise.md) — चीन के डी-डॉलरीकरण प्रयास डॉलर के वर्चस्व पर वर्तमान प्राथमिक दबाव हैं
-- [history/economic-history.md](../history/economic-history.md) — Bretton Woods, पेट्रोडॉलर, और वित्तीयकरण इस विषय के पीछे की विशिष्ट आर्थिक इतिहास हैं
-- [finance/investing-beyond-index-funds.md](../finance/investing-beyond-index-funds.md) — I-bonds, सोना, अंतरराष्ट्रीय इक्विटी — डॉलर गिरावट के विरुद्ध स्थिति बनाने के वित्तीय साधन
+- [geopolitics/us-empire-decline-preparation.md](../../geopolitics/us-empire-decline-preparation.md) — रिज़र्व मुद्रा इतिहास उस फ़ाइल में तैयारी की सिफारिशों का विश्लेषणात्मक आधार है
+- [geopolitics/china-rise.md](../../geopolitics/china-rise.md) — चीन के डी-डॉलरीकरण प्रयास डॉलर के वर्चस्व पर वर्तमान प्राथमिक दबाव हैं
+- [history/economic-history.md](../../history/economic-history.md) — Bretton Woods, पेट्रोडॉलर, और वित्तीयकरण इस विषय के पीछे की विशिष्ट आर्थिक इतिहास हैं
+- [finance/investing-beyond-index-funds.md](../../finance/investing-beyond-index-funds.md) — I-bonds, सोना, अंतरराष्ट्रीय इक्विटी — डॉलर गिरावट के विरुद्ध स्थिति बनाने के वित्तीय साधन
 
 ## स्थिति
 - [x] प्रारंभिक फ़ाइल लिखी गई

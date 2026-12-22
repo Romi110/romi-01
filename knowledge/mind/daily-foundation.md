@@ -188,7 +188,7 @@ None of these are complicated. They're all uncomfortable initially because they 
 - [stoic-daily-practice.md](../philosophy/stoic-daily-practice.md) — the philosophical framework for the morning/evening review habit; this file covers what to do, that one covers the Stoic method behind the reflection
 - [habit-design.md](../mind/habit-design.md) — the mechanics of building any of the habits described here; if something isn't sticking, the answer is usually there
 - [tax-optimization.md](../finance/tax-optimization.md) — the specific financial vehicles (Roth, 401k, HSA) behind the financial goals in this file
-- [mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — the daily 10-minute mobility practice that covers the physical maintenance minimum
+- [mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — the daily 10-minute mobility practice that covers the physical maintenance minimum
 
 ---
 

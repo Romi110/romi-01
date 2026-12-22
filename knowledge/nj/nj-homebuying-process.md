@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Homebuying Process
 *The NJ-specific mechanics of buying a home — attorney review, the timeline, closing costs, and what's different from most states*
 

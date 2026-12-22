@@ -78,7 +78,7 @@ After those are stable, add one morning routine element: warm water, brief breat
 
 - [fitness-plan.md](../health/fitness-plan.md) — Physical training is one of the pillars these systems build around; they share the same premise that consistent practice beats intensity.
 - [stoicism.md](../philosophy/stoicism.md) — Stoic *melete* (daily practice) and Stoic morning/evening routines parallel Ayurvedic dinacharya closely.
-- [vegetarian-protein.md](../health/vegetarian-protein.md) — Ayurveda and TCM are inherently vegetarian-forward; food choices connect directly.
+- [nutrition.md](nutrition.md) — Ayurveda and TCM are inherently vegetarian-forward; food choices connect directly.
 
 ## Status
 - [ ] Initial file written

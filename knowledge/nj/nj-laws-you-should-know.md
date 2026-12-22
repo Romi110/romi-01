@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Laws You Should Know
 *Unique, counterintuitive, and high-stakes NJ laws every resident gets surprised by — before the surprise costs you*
 

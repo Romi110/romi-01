@@ -17,7 +17,7 @@ Work through each check in order. Report findings before making changes.
 List every file currently in the repo. Compare against:
 - The prompts table in `CLAUDE.md`
 - The prompts table in `prompts/README.md`
-- The catalog in `knowledge/CATALOG.md` — this is the authoritative file registry; do not use `DESIGN.md` as a file list source
+- The catalog in `knowledge/CATALOG.md` (plus domain sub-catalogs) — this is the authoritative file registry
 
 Flag anything that exists in docs but not on disk, or on disk but not in docs.
 
@@ -44,6 +44,13 @@ Read `knowledge/CATALOG.md`. For each topic marked `[ ]` (planned):
 
 For each topic marked `[x]` (done):
 - Does the referenced knowledge file actually exist on disk?
+
+Also check: no domain has more than 5 `[ ]` entries (overflow belongs in `BACKLOG.md`), and nothing in `BACKLOG.md` already has a file.
+
+---
+
+### 5. Site Build Check
+Run `python -m mkdocs build --strict`. It must finish with no warnings. Any broken-link warning is a real error — links to planned topics are already handled by `hooks/site_hooks.py`.
 
 ---
 

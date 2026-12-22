@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Activities Guide
 *Restaurants, date spots, hobbies to build, and what's actually worth doing across South and North NJ*
 

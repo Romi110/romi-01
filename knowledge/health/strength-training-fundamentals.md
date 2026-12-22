@@ -161,7 +161,7 @@ Training is a stress that damages tissue. Adaptation happens during recovery, no
 
 **Beginners gain from almost anything; intermediates need to be more precise.** In the first 6–12 months, any resistance training with progressive overload produces rapid adaptation. After that, specificity matters more — what you train is what you improve.
 
-**Skill precedes load.** In kettlebell and mace training specifically, movement quality is the prerequisite for adding weight. A sloppy swing with 32kg is less productive and more dangerous than a perfect swing with 24kg. Mobility is the joint-level version of this — [health/mobility-and-flexibility.md](mobility-and-flexibility.md) covers what restricts movement quality and how to fix it.
+**Skill precedes load.** In kettlebell and mace training specifically, movement quality is the prerequisite for adding weight. A sloppy swing with 32kg is less productive and more dangerous than a perfect swing with 24kg. Mobility is the joint-level version of this — [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) covers what restricts movement quality and how to fix it.
 
 **Soreness is not a training signal.** DOMS (delayed onset muscle soreness, peaking 24–48 hours post-session) indicates a training stimulus occurred, but its intensity doesn't correlate with quality of adaptation. Training the same exercise repeatedly produces less soreness as the nervous system adapts — that's adaptation, not reduced training value. Don't chase soreness.
 
@@ -169,7 +169,7 @@ Training is a stress that damages tissue. Adaptation happens during recovery, no
 
 ## Getting Started
 
-1. **Understand your current baseline.** Can you do a proper hip hinge with a flat back? Can you press a KB overhead without the lower back arching? Run the mobility tests in [health/mobility-and-flexibility.md](mobility-and-flexibility.md) first — movement quality is the ceiling on training quality.
+1. **Understand your current baseline.** Can you do a proper hip hinge with a flat back? Can you press a KB overhead without the lower back arching? Run the mobility tests in [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) first — movement quality is the ceiling on training quality.
 2. **Establish your movement patterns before chasing load.** Master the hinge, the goblet squat, and the press with a weight you can control perfectly before increasing.
 3. **Add one progressive overload principle systematically.** For the first 8 weeks, track whether you're adding reps or weight session over session. If neither is moving, the stimulus isn't increasing.
 4. **Add HIIT as a supplement, not a replacement.** One HIIT session per week (KB swing intervals or AMRAP) is a meaningful addition to 3x/week strength training without creating recovery problems.
@@ -198,7 +198,7 @@ Training is a stress that damages tissue. Adaptation happens during recovery, no
 ## Connections
 
 - [health/fitness-plan.md](fitness-plan.md) — Romi's actual training schedule: the 3x/week KB/mace program, nutrition guidelines, and goals. These fundamentals explain why that program is structured the way it is.
-- [health/mobility-and-flexibility.md](mobility-and-flexibility.md) — Mobility is the prerequisite for training quality. Before increasing load, ensure the range is available. The hip hinge, overhead press, and mace rotations all have specific mobility requirements covered there.
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — Mobility is the prerequisite for training quality. Before increasing load, ensure the range is available. The hip hinge, overhead press, and mace rotations all have specific mobility requirements covered there.
 - [health/nutrition.md](nutrition.md) — Protein intake and total calories are training variables as much as sets and reps. Training adaptation without adequate protein is like laying rebar without concrete.
 - [mind/building-discipline.md](../mind/building-discipline.md) — Consistency over optimization. The discipline principle (act on intention regardless of motivation) is what converts training knowledge into training results.
 

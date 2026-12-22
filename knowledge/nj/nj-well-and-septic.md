@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Well and Septic
 *Private water and wastewater systems in NJ — how they work, how to inspect them, what fails, and what it costs*
 

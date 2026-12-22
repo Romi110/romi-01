@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Running a Retail Business in NJ
 *Legal structure, licensing, location, operations, and financials for a retail location in New Jersey*
 

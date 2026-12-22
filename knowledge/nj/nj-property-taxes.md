@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Property Taxes
 *Highest in the US — how assessment works, how to fight it, and how to legally reduce what you pay*
 
@@ -170,7 +175,7 @@ Not directly relevant at 28, but relevant for parents or family members who own 
 
 ## Connections
 
-- [finance/nj-homebuying-process.md](../finance/nj-homebuying-process.md) — Property taxes are baked into every purchase: factor effective rate in addition to purchase price
+- [finance/nj-homebuying-process.md](nj-homebuying-process.md) — Property taxes are baked into every purchase: factor effective rate in addition to purchase price
 - [finance/homeownership-costs.md](../finance/homeownership-costs.md) — Property taxes are typically the largest ongoing homeownership cost in NJ
 - [nj/nj-laws-you-should-know.md](nj-laws-you-should-know.md) — Farmland Assessment and Right to Farm Act connect to this file
 - [farming/self-sustainable-farming.md](../farming/self-sustainable-farming.md) — Farmland Assessment provides a direct financial incentive for agricultural use of qualifying land

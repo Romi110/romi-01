@@ -130,9 +130,9 @@ The research converges on a few factors:
 
 - [psychology/behavioral-psychology.md](behavioral-psychology.md) — behaviorism treats motivation as external reinforcement; SDT shows why that model is incomplete for complex, valued activities
 - [psychology/attachment-theory.md](attachment-theory.md) — relatedness is a core SDT need; attachment security affects how safely people pursue autonomy and competence
-- [mind/building-discipline.md](../mind/building-discipline.md) — discipline is relevant when motivation is low; but the better long-term move is engineering the motivational conditions so discipline is less needed
-- [mind/habit-design.md](../mind/habit-design.md) — habits reduce reliance on ongoing motivation; automating behavior removes it from the motivational equation entirely
-- [philosophy/stoicism.md](../philosophy/stoicism.md) — Stoicism emphasizes acting from virtue regardless of outcome, which is essentially the most autonomous and internally regulated form of motivation possible
+- [mind/building-discipline.md](../building-discipline.md) — discipline is relevant when motivation is low; but the better long-term move is engineering the motivational conditions so discipline is less needed
+- [mind/habit-design.md](../habit-design.md) — habits reduce reliance on ongoing motivation; automating behavior removes it from the motivational equation entirely
+- [philosophy/stoicism.md](../../philosophy/stoicism.md) — Stoicism emphasizes acting from virtue regardless of outcome, which is essentially the most autonomous and internally regulated form of motivation possible
 
 ## Status
 - [x] Initial file written

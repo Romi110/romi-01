@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Owner Compensation Strategy
 *How to pay yourself from a business — salary, distributions, owner's draw — and how the structure of that payment changes what you owe in taxes.*
 
@@ -136,13 +141,13 @@ Business owners have more income timing flexibility than employees. Strategies:
 
 **The payroll tax administration burden of S-corp**: S-corp owners must run actual payroll — withhold and remit federal and state payroll taxes, file quarterly 941 forms, issue a W-2 at year end. This costs $500–$2,000/year in payroll service fees (Gusto, ADP, etc.). Factor this into the break-even calculation. The S-corp election only makes sense when the payroll tax savings exceed the administrative cost — roughly $50k+ of net income above your salary is the common threshold.
 
-**NJ-specific**: NJ has its own payroll taxes and does not conform to all federal S-corp rules. NJ taxes S-corp income at both the corporate level (via the NJ S-corp filing) and at the individual level. See [nj-business-taxes](nj-business-taxes.md) for the full NJ picture.
+**NJ-specific**: NJ has its own payroll taxes and does not conform to all federal S-corp rules. NJ taxes S-corp income at both the corporate level (via the NJ S-corp filing) and at the individual level. See [nj-business-taxes](../nj/nj-business-taxes.md) for the full NJ picture.
 
 **Social Security implications**: By reducing the salary subject to Social Security taxes, you're also reducing your eventual Social Security benefit. Social Security benefits are calculated on your 35 highest-earning years. If you're consistently keeping salary low, consider whether the lifetime SS benefit reduction is worth the current-year payroll tax savings. At current benefit levels, this is usually worth it if you're also maximizing retirement accounts (better long-term vehicle), but it's worth modeling.
 
 **Working spouse considerations**: If your spouse is also an S-corp owner or self-employed, each person has their own solo 401k contribution limits and salary/distribution split. Two business owners in a household can shelter $140k+/year in solo 401ks.
 
-**The SALT cap**: The 2017 TCJA capped the state and local tax (SALT) deduction at $10,000 for individuals. As a business owner in NJ, your business's state income taxes (pass-through entity tax, or PTET) can be deducted at the business level — bypassing the SALT cap entirely. NJ's BAIT (Business Alternative Income Tax) election lets the entity pay NJ tax and deduct it federally. This is one of the most valuable NJ-specific tax elections available to S-corp owners. See [nj-business-taxes](nj-business-taxes.md).
+**The SALT cap**: The 2017 TCJA capped the state and local tax (SALT) deduction at $10,000 for individuals. As a business owner in NJ, your business's state income taxes (pass-through entity tax, or PTET) can be deducted at the business level — bypassing the SALT cap entirely. NJ's BAIT (Business Alternative Income Tax) election lets the entity pay NJ tax and deduct it federally. This is one of the most valuable NJ-specific tax elections available to S-corp owners. See [nj-business-taxes](../nj/nj-business-taxes.md).
 
 ---
 
@@ -190,10 +195,10 @@ Business owners have more income timing flexibility than employees. Strategies:
 
 ## Connections
 
-- [nj-business-taxes.md](nj-business-taxes.md) — NJ BAIT election, NJ S-corp filing requirements, NJ-specific payroll and income tax rules
+- [nj-business-taxes.md](../nj/nj-business-taxes.md) — NJ BAIT election, NJ S-corp filing requirements, NJ-specific payroll and income tax rules
 - [tax-optimization.md](../finance/tax-optimization.md) — 401k, Roth IRA, HSA mechanics; the personal accounts that receive the income extracted from the business
 - [family-wealth-strategy.md](../finance/family-wealth-strategy.md) — how business income feeds the broader wealth stack: solo 401k, S-corp distributions into investment accounts, trust funding
-- [nj-retail-overview.md](nj-retail-overview.md) — if you own NJ retail: entity structure is set at formation; this file covers the compensation layer on top
+- [nj-retail-overview.md](../nj/nj-retail-overview.md) — if you own NJ retail: entity structure is set at formation; this file covers the compensation layer on top
 
 ---
 

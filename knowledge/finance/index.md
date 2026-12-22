@@ -13,6 +13,7 @@ Investing, taxes, estate planning, insurance, wealth strategy.
 - [Investing Beyond Index Funds](investing-beyond-index-funds.md)
 - [Life Insurance](life-insurance.md)
 - [Owner Compensation Strategy](owner-compensation-strategy.md)
+- [Premium Credit Cards](premium-credit-cards.md)
 - [Side Projects To Income](side-projects-to-income.md)
 - [Starting Your Own Business](starting-your-own-business.md)
 - [Tax Optimization](tax-optimization.md)

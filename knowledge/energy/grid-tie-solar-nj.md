@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Grid-Tie Solar in New Jersey
 *NJ-specific incentives, the SuSI/SREC landscape, permitting process, and whether the numbers actually work*
 

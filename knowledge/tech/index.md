@@ -6,13 +6,13 @@ AI, infrastructure, homelab, networking, software.
 **Ai**
 
 - [Ai Ecosystem](ai/ai-ecosystem.md)
-- [Ai Job Market](ai/ai-job-market.md)
 - [Ai Productivity Stack](ai/ai-productivity-stack.md)
 - [Building Ai Products](ai/building-ai-products.md)
 - [Building With Claude Api](ai/building-with-claude-api.md)
 - [Claude Code Workflow](ai/claude-code-workflow.md)
 - [Coding With Ai](ai/coding-with-ai.md)
 - [How Claude Works](ai/how-claude-works.md)
+- [Ollama Automation Scripting](ai/ollama-automation-scripting.md)
 
 **Infrastructure**
 

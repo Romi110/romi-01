@@ -59,7 +59,7 @@ Folders become sections in the left sidebar automatically — no config needed w
 knowledge/finance/real-estate-basics.md  →  appears under Finance in sidebar
 ```
 
-**New domain folder:** create the folder with an `index.md` (required — see the `index.md` rule in `CLAUDE.md`) plus at least one topic file, and add the domain to `nav:` in `mkdocs.yml`.
+**New domain folder:** create the folder with an `index.md` (required — see the `index.md` rule in `CLAUDE.md`) plus at least one topic file. It appears in the sidebar automatically — there is no `nav:` block to edit. If the folder name doesn't title-case well (e.g. `nj` → "Nj"), add it to `SECTION_TITLES` in `hooks/site_hooks.py`.
 
 ```
 knowledge/law/
@@ -94,16 +94,32 @@ Two Hindi locations with different roles:
 
 ---
 
-## Build warnings
+## Build hooks and strict mode
 
-Every build prints warnings like:
+The deploy runs `mkdocs build --strict`: **any warning fails the deploy**, so a broken link never reaches the live site. Run the same command locally before pushing:
 
+```bash
+python -m mkdocs build --strict
 ```
-WARNING - 'finance/insurance-basics.md' contains a link 'emergency-fund.md',
-but the target is not found among documentation files.
+
+`hooks/site_hooks.py` (registered under `hooks:` in `mkdocs.yml`) does three things at build time:
+
+1. **Planned links.** A link to a file that doesn't exist yet, but whose name is listed `[ ]` in a `CATALOG.md` or in `BACKLOG.md`, renders as plain text marked *(planned)*. The markdown source keeps the real link, so it goes live the day the file is written. A link to anything else that doesn't exist is a real error.
+2. **Sidebar titles.** Folder-generated section names get fixed up (`Nj` → "New Jersey", `Ai` → "AI").
+3. **Sidebar cleanup.** CATALOG pages stay out of the sidebar (they're still published and linkable), Tags sits right after Home, and the footer's previous/next links follow the cleaned-up order.
+
+## Tags
+
+Files can carry front matter tags, collected on the Tags page:
+
+```yaml
+---
+tags:
+  - nj
+---
 ```
 
-These are links in **Connections sections pointing to planned but not-yet-written files**. Safe to ignore — they become valid links as those files get written.
+Currently used: `nj` — every New Jersey–specific file, wherever it's filed.
 
 ---
 
@@ -113,5 +129,5 @@ These are links in **Connections sections pointing to planned but not-yet-writte
 |------|----------|
 | `knowledge/` (including `knowledge/hindi/`) | Yes |
 | `hindi/` (root translation tooling) | No (see above) |
-| `context/`, `goals/`, `prompts/`, `templates/` | No |
+| `context/`, `goals/`, `prompts/`, `templates/`, `html/`, `hooks/` | No |
 | Root `.md` files (`CLAUDE.md`, etc.) | No |

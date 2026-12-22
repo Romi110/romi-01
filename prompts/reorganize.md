@@ -41,7 +41,7 @@ Still working from CATALOG.md only — no file reads.
 
 **Sub-catalog trigger (25+ written files):** If the domain has 25+ `[x]` entries, create `knowledge/[domain]/CATALOG.md` and replace the domain section in the main CATALOG.md with a single pointer:
 ```
-## Domain → see knowledge/[domain]/CATALOG.md (N written, N planned)
+## Domain → see knowledge/[domain]/CATALOG.md
 ```
 The domain catalog lists all entries flat, including any sub-folder files by path prefix. It never points to further catalogs.
 

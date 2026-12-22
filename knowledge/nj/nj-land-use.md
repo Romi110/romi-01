@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Land Use
 *How NJ controls what you can build, farm, and develop — zoning, variances, environmental overlays, and what it means for property decisions*
 

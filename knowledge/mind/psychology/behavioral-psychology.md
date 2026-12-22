@@ -18,7 +18,7 @@ You are being conditioned constantly — by your environment, by the people arou
 - Understand why willpower is a losing strategy against well-designed conditioning
 - Read others' behavior by asking "what is this pattern being reinforced by?"
 
-This is the scientific foundation under [mind/habit-design.md](../mind/habit-design.md). That file covers the practical application; this one explains why it works.
+This is the scientific foundation under [mind/habit-design.md](../habit-design.md). That file covers the practical application; this one explains why it works.
 
 ## Core Concepts
 
@@ -106,7 +106,7 @@ This is the behavioral substrate of depression. It also explains why people who 
 
 ## Getting Started
 
-1. Map one current habit using the cue-routine-reward structure from [mind/habit-design.md](../mind/habit-design.md). What triggers it? What reinforces it?
+1. Map one current habit using the cue-routine-reward structure from [mind/habit-design.md](../habit-design.md). What triggers it? What reinforces it?
 2. Identify one behavior you've been trying to change with willpower. Ask: what is maintaining this behavior? What is it reinforced by? What schedule?
 3. Look at an area where you've felt helpless or passive. Ask: what was the conditioning history? Did effort produce unpredictable results for long enough to train passivity?
 
@@ -127,10 +127,10 @@ This is the behavioral substrate of depression. It also explains why people who 
 
 ## Connections
 
-- [mind/habit-design.md](../mind/habit-design.md) — direct applied layer of this file; the cue-routine-reward loop is operant conditioning in practice
+- [mind/habit-design.md](../habit-design.md) — direct applied layer of this file; the cue-routine-reward loop is operant conditioning in practice
 - [psychology/social-psychology.md](social-psychology.md) — social reinforcement (approval, belonging, status) is one of the most powerful reinforcers in human behavior
 - [psychology/cognitive-psychology.md](cognitive-psychology.md) — cognitive psychology developed in part as a response to the limits of pure behaviorism; both frameworks are needed
-- [mind/building-discipline.md](../mind/building-discipline.md) — willpower is a limited resource; environment design (stimulus control) is what actually works long-term
+- [mind/building-discipline.md](../building-discipline.md) — willpower is a limited resource; environment design (stimulus control) is what actually works long-term
 
 ## Status
 - [x] Initial file written

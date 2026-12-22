@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Right to Farm
 *How NJ law protects agricultural operations from nuisance claims — and the financial benefits that come with it*
 

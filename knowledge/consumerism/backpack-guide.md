@@ -13,7 +13,7 @@ The core fact most people never learn: a backpack's suspension system — how lo
 
 ## Why It Matters
 
-You carry a bag daily — commuting, at the gym, on NJ trail days. A pack that dumps its full weight onto your shoulders and traps your shoulders forward compounds directly against the desk-job posture problem [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) is already fighting, and against the T-spine and shoulder mobility you're building for kettlebell and mace work. This is the same logic as [walking-shoe-guide.md](walking-shoe-guide.md): the equipment you touch every day either supports the mechanics you're training or quietly undoes them.
+You carry a bag daily — commuting, at the gym, on NJ trail days. A pack that dumps its full weight onto your shoulders and traps your shoulders forward compounds directly against the desk-job posture problem [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) is already fighting, and against the T-spine and shoulder mobility you're building for kettlebell and mace work. This is the same logic as [walking-shoe-guide.md](walking-shoe-guide.md): the equipment you touch every day either supports the mechanics you're training or quietly undoes them.
 
 ---
 
@@ -90,7 +90,7 @@ As a rule of thumb, a loaded pack shouldn't exceed roughly 20% of your body weig
 - [buy-it-for-life.md](buy-it-for-life.md) — Durable pack brands (Filson, Goruck, Saddleback, Duluth Pack) for construction and longevity; this file covers the ergonomics those recommendations don't address
 - [outdoor-gear-bifl.md](outdoor-gear-bifl.md) — The specific farm/hiking daypack pick (Osprey Talon 22); this file explains the load-transfer principles behind why that pick works
 - [walking-shoe-guide.md](walking-shoe-guide.md) — Same pattern applied to a different daily-worn category: biomechanical support over durability or looks
-- [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Forward-shoulder posture from a bad pack directly undermines the T-spine and shoulder mobility work covered there
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — Forward-shoulder posture from a bad pack directly undermines the T-spine and shoulder mobility work covered there
 
 ---
 

@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Craft Beer
 *NJ's brewing scene, regional taprooms, and the local ingredients that make a state beer culture worth learning from.*
 

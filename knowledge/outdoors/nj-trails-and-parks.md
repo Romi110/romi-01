@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Trails and Parks
 *The best outdoor destinations in New Jersey — Pinelands, shore, mountains, and water trails — organized by region and what they're actually good for*
 

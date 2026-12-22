@@ -37,11 +37,11 @@ Use **formal register** throughout — `आप` (not `तुम` or `तू`), f
 - War → युद्ध
 - Empire → साम्राज्य
 
-When uncertain, prefer the Hindi term over transliteration. See `context/hindi-glossary.md` for domain-specific decisions.
+When uncertain, prefer the Hindi term over transliteration. See `hindi/context/hindi-glossary.md` for domain-specific decisions.
 
 ## Domain-Specific Terminology
 
-All recurring technical terms are resolved in `context/hindi-glossary.md`. Always use those translations — do not re-derive them. If a term isn't in the glossary and you coin a translation, note it in the translation file's footer so the glossary can be updated.
+All recurring technical terms are resolved in `hindi/context/hindi-glossary.md`. Always use those translations — do not re-derive them. If a term isn't in the glossary and you coin a translation, note it in the translation file's footer so the glossary can be updated.
 
 ## Structural Elements
 

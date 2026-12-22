@@ -172,7 +172,7 @@ The final image — widely theorized and consistent with Oda's own early sketche
 
 ## Connections
 
-- [manga/one-piece-arcs.md](one-piece-arcs.md) — The complete arc breakdown this file builds on
+- [writing/one-piece-arcs.md](one-piece-arcs.md) — The complete arc breakdown this file builds on
 - [philosophy/stoicism.md](../philosophy/stoicism.md) — The "inherited will" in One Piece is Stoic legacy theory in narrative form: virtue passed through example and sacrifice, not blood
 - [philosophy/death-and-impermanence.md](../philosophy/death-and-impermanence.md) — Ace's death, Whitebeard's death, and the entire theme of "a person's will surviving their body" maps directly onto this
 

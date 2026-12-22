@@ -67,7 +67,7 @@ The common mental model of memory is a recording: events are stored and retrieve
 
 ### Cognitive Biases — The Systematic Errors
 
-These are covered in depth in [mind/mental-models.md](../mind/mental-models.md). The most important ones to understand from a cognitive psychology standpoint:
+These are covered in depth in [mind/mental-models.md](../mental-models.md). The most important ones to understand from a cognitive psychology standpoint:
 
 **Confirmation bias** — The tendency to search for, interpret, and recall information in a way that confirms existing beliefs. The default mode of belief updating. The mind is not a truth-seeking machine; it's a belief-defending machine that uses evidence selectively.
 
@@ -137,10 +137,10 @@ You cannot think your way out of cognitive bias. Awareness raises the threshold 
 
 ## Connections
 
-- [mind/mental-models.md](../mind/mental-models.md) — cognitive biases are covered as practical mental models there; this file provides the psychological foundation
+- [mind/mental-models.md](../mental-models.md) — cognitive biases are covered as practical mental models there; this file provides the psychological foundation
 - [psychology/behavioral-psychology.md](behavioral-psychology.md) — behaviorism and cognitive psychology developed in tension; the full picture needs both; conditioning shapes what schemas are activated
 - [psychology/social-psychology.md](social-psychology.md) — schemas and availability bias explain much of in-group/out-group dynamics and the fundamental attribution error
-- [mind/decision-making.md](../mind/decision-making.md) — decision frameworks are designed to compensate for the cognitive errors described here
+- [mind/decision-making.md](../decision-making.md) — decision frameworks are designed to compensate for the cognitive errors described here
 
 ## Status
 - [x] Initial file written

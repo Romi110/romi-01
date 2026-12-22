@@ -86,7 +86,7 @@ Chronic stress elevates cortisol, which disrupts the growth cycle by pushing fol
 Hypothyroidism (underactive thyroid) causes diffuse hair loss that doesn't respond to nutritional or topical interventions. If shedding is significant and doesn't respond to nutritional optimization, thyroid function (TSH, T3, T4) is worth checking.
 
 **Sleep:**
-Growth hormone (GH) peaks during deep sleep and plays a role in follicle activity. Poor sleep quality reduces GH output. Sleep is covered in [health/sleep-science.md](sleep-science.md).
+Growth hormone (GH) peaks during deep sleep and plays a role in follicle activity. Poor sleep quality reduces GH output. Sleep is covered in [health/sleep-science.md](../sleep-science.md).
 
 ---
 

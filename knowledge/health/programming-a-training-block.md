@@ -218,7 +218,7 @@ A deload is not optional — it's part of the program. During weeks 5–6 (peak 
 - [health/fitness-plan.md](fitness-plan.md) — Romi's current routine. This block extends and periodizes that routine with explicit progression rules and fat-loss structure.
 - [health/nutrition.md](nutrition.md) — Protein sources and daily nutrition framework. The caloric target from this file needs the specific foods from that one.
 - [health/meal-prep.md](meal-prep.md) — Weekly prep system that makes hitting protein targets on training days practical without cooking every day.
-- [health/mobility-and-flexibility.md](mobility-and-flexibility.md) — The Sunday mobility session in this block is not optional padding. Hip and thoracic restrictions limit the quality of swings, presses, and mace work throughout the week.
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — The Sunday mobility session in this block is not optional padding. Hip and thoracic restrictions limit the quality of swings, presses, and mace work throughout the week.
 
 ## Status
 - [x] Initial file written

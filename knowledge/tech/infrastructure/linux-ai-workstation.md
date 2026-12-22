@@ -75,15 +75,7 @@ curl http://localhost:11434/api/generate \
 
 ### MLX (macOS only)
 
-MLX is Apple's machine learning framework, optimized for Apple Silicon. For many models, running via MLX instead of Ollama's default Metal backend gives 20-40% faster inference on Apple Silicon. The `mlx-lm` Python package handles this.
-
-```bash
-pip install mlx-lm
-python -m mlx_lm.generate --model mlx-community/Llama-3.1-8B-Instruct-4bit \
-    --prompt "Write a Python script that..."
-```
-
-For interactive use, Ollama is simpler. For batch scripting where you want maximum speed, MLX is worth the extra setup on Mac.
+Apple's ML framework runs 20–40% faster than Ollama's Metal backend for batch work on Apple Silicon. Irrelevant on the Linux path; covered in [macos-ai-workstation.md](macos-ai-workstation.md).
 
 ### Model Selection
 
@@ -240,42 +232,7 @@ The workflow: describe what you want → review the output → run it. You stay 
 
 ### Automating with Ollama API in Python (both platforms)
 
-This is the one function you'll use everywhere:
-
-```python
-import requests
-
-def ask_model(prompt, model="llama3.1:8b"):
-    r = requests.post("http://localhost:11434/api/generate",
-        json={"model": model, "prompt": prompt, "stream": False})
-    return r.json()["response"]
-
-# In a cron job
-diff_text = subprocess.check_output(["git", "diff", "HEAD~1"]).decode()
-summary = ask_model(f"Summarize these changes in plain English:\n{diff_text}")
-
-# In a file-processing pipeline
-for file in pathlib.Path("~/Documents").glob("*.txt"):
-    summary = ask_model(f"Summarize this document in 3 bullets:\n{file.read_text()}")
-```
-
-Same API, same function, works everywhere you have Ollama running.
-
-### MLX (macOS only, optional)
-
-For batch automation where latency matters, MLX can be 20-40% faster than Ollama on Apple Silicon:
-
-```bash
-pip install mlx-lm
-
-python -m mlx_lm.generate \
-    --model mlx-community/Llama-3.1-8B-Instruct-4bit \
-    --prompt "Write a Python script that..."
-```
-
-The mlx-community HuggingFace org has pre-quantized versions of most popular models. Use this when you're running inference in a tight loop and need the throughput.
-
----
+One Python function against `http://localhost:11434` powers every pipeline — cron jobs, file processing, commit summaries. The function and the scheduling patterns are in [ollama-automation-scripting.md](../ai/ollama-automation-scripting.md); on Linux, schedule with `cron` or a systemd timer.
 
 ## Linux-Specific Setup
 
@@ -390,7 +347,7 @@ The software setup on either platform takes 2-3 hours. The value shows up in the
 ## Connections
 
 - [homelab-overview.md](homelab-overview.md) — broader homelab context; this is one component of a personal infrastructure stack
-- [quality-life-upgrades.md](../consumerism/quality-life-upgrades.md) — digital infrastructure upgrades; a local AI workstation is the highest-leverage tool investment on that list
+- [quality-life-upgrades.md](../../consumerism/quality-life-upgrades.md) — digital infrastructure upgrades; a local AI workstation is the highest-leverage tool investment on that list
 - [networking-fundamentals.md](networking-fundamentals.md) — relevant if you want to access this machine remotely over your home network or expose the Ollama API to other devices
 
 ---

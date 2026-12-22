@@ -75,7 +75,7 @@ The mathematics of uncertainty. Two related but distinct things:
 
 **Bayes' theorem**: P(A|B) = P(B|A) × P(A) / P(B). The probability of hypothesis A given evidence B equals the likelihood of seeing B if A is true, times your prior belief in A, normalized. The foundation of rational belief updating. If you understand one mathematical result for navigating the world, make it Bayes.
 
-**Statistics** (applied): drawing inferences from data. Descriptive statistics (mean, median, variance), inferential statistics (hypothesis testing, confidence intervals, regression), and Bayesian statistics (updating beliefs with evidence). See [science/science-literacy.md](science-literacy.md) for the applied side.
+**Statistics** (applied): drawing inferences from data. Descriptive statistics (mean, median, variance), inferential statistics (hypothesis testing, confidence intervals, regression), and Bayesian statistics (updating beliefs with evidence). See [science/science-literacy.md](../science/science-literacy.md) for the applied side.
 
 **Distributions**: the shape of randomness. Normal (bell curve) — heights, measurement errors. Poisson — rare events per time period (website crashes, queue arrivals). Exponential — time between events. Power law — wealth, city sizes, internet traffic (fat tails, extreme outliers matter). Most real-world data is not normally distributed; assuming it is causes significant errors.
 
@@ -191,7 +191,7 @@ The meta-skill: how to reason rigorously.
 ## Connections
 
 - [science/statistics-basics.md](statistics-basics.md) — applied statistics (distributions, hypothesis testing, Bayesian reasoning) — the practice-facing side of probability theory
-- [science/science-literacy.md](science-literacy.md) — p-values, effect sizes, replication — applied statistical reasoning
+- [science/science-literacy.md](../science/science-literacy.md) — p-values, effect sizes, replication — applied statistical reasoning
 - [economics/microeconomics.md](../economics/microeconomics.md) — marginal analysis (calculus), game theory (probability + discrete math), optimization
 - [economics/macroeconomics.md](../economics/macroeconomics.md) — IS-LM and AD/AS models are mathematical frameworks applied to economics
 - [mind/mental-models.md](../mind/mental-models.md) — probabilistic thinking and expected value as general mental models

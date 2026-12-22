@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Emergency Preparedness
 *72-hour kit, water storage, power outages, and NJ-specific scenarios*
 

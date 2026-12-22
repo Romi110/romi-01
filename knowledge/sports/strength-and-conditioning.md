@@ -70,7 +70,7 @@ Injury prevention isn't caution — it's deliberate loading of structures that c
 
 **Tissue load management**: most overuse injuries (stress fractures, tendinopathies) are simply too much load added too quickly. The 10% rule — don't increase weekly training volume by more than 10% per week — is a rough but useful guardrail. Acute load spikes kill tissue that would survive a gradual build.
 
-**Mobility as prehab**: restricted hips force the lumbar spine to compensate during hinge and squat movements. Restricted thoracic spine forces shoulder compensation during overhead press. Mobility work is structural — see [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md).
+**Mobility as prehab**: restricted hips force the lumbar spine to compensate during hinge and squat movements. Restricted thoracic spine forces shoulder compensation during overhead press. Mobility work is structural — see [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md).
 
 ### Energy System Development
 
@@ -124,7 +124,7 @@ Athletic performance draws on three energy systems depending on duration and int
 ## Connections
 
 - [health/strength-training-fundamentals.md](../health/strength-training-fundamentals.md) — Progressive overload, movement patterns, and training types are the foundation S&C builds on. Read that for the principles; this file is the performance application layer.
-- [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Mobility is the prerequisite for S&C quality. A restricted hip can't produce full power expression in a jump or cut, and the spine compensates in ways that create injury.
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — Mobility is the prerequisite for S&C quality. A restricted hip can't produce full power expression in a jump or cut, and the spine compensates in ways that create injury.
 - [sports/skill-development.md](skill-development.md) — Basketball-specific application: lateral quickness drills, court conditioning, and explosiveness in the context of the sport. S&C builds the physical qualities; skill development applies them.
 - [health/programming-a-training-block.md](../health/programming-a-training-block.md) — How to integrate S&C into a structured weekly block without creating recovery conflicts with strength training.
 

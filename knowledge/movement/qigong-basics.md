@@ -117,7 +117,7 @@ In Western terms: chronic tension in muscles not performing a current function i
 - [health/holistic-health-practices.md](../health/holistic-health-practices.md) — Qigong is one of the four pillars of TCM; this file is the practice deep-dive
 - [mind/meditation-practice.md](../mind/meditation-practice.md) — Zhan Zhuang is standing meditation; the attentional training overlaps directly with seated practice
 - [movement/yoga-fundamentals.md](yoga-fundamentals.md) — Indian and Chinese parallel systems; both are movement-breath-attention practices from ancient traditions, complementary rather than redundant
-- [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Ba Duan Jin covers full-body joint mobility; active complement to dedicated joint-specific mobility drills
+- [movement/mobility-and-flexibility.md](mobility-and-flexibility.md) — Ba Duan Jin covers full-body joint mobility; active complement to dedicated joint-specific mobility drills
 
 ---
 

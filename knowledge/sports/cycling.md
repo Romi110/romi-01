@@ -15,7 +15,7 @@ It's low-impact — knees and joints tolerate cycling far better than running, w
 
 ### The four disciplines
 
-**Road**: skinny tires, drop handlebars, lightest weight, built for pavement and speed. Best for building an aerobic base efficiently — this is the "Zone 2 cardio" bike referenced in [sports/strength-and-conditioning.md](strength-and-conditioning.md#L83), which notes easy bike riding as a core aerobic-base builder that supports recovery between hard training sessions.
+**Road**: skinny tires, drop handlebars, lightest weight, built for pavement and speed. Best for building an aerobic base efficiently — this is the "Zone 2 cardio" bike referenced in [sports/strength-and-conditioning.md](strength-and-conditioning.md), which notes easy bike riding as a core aerobic-base builder that supports recovery between hard training sessions.
 
 **Gravel**: road-bike geometry with wider, knobbier tires and disc brakes. Handles pavement, dirt roads, and light trail equally well. It's the most versatile choice and the one most recommended for someone who hasn't picked a discipline yet — you can ride it on Pinelands sand roads and still keep pace on pavement.
 

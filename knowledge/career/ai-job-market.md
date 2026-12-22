@@ -19,7 +19,7 @@ You're a tech professional at 28. The choices you make now about where to specia
 
 Don't think about which *jobs* AI replaces — think about which *tasks* within a job. A lawyer's job includes: legal research, brief writing, client communication, courtroom strategy, and negotiation. AI is good at the first two. The last three are harder to automate. So the lawyer's job changes shape, not disappears.
 
-The underlying framework (Acemoglu & Autor's task-based model) is covered in [labor-economics.md](../../economics/labor-economics.md). The key update for AI: this round of automation reaches into *cognitive non-routine tasks* — legal research, code generation, writing, image generation — which previous automation didn't touch. The historical reassurance that "automation only replaces routine work" needs revising.
+The underlying framework (Acemoglu & Autor's task-based model) is covered in [labor-economics.md](../economics/labor-economics.md). The key update for AI: this round of automation reaches into *cognitive non-routine tasks* — legal research, code generation, writing, image generation — which previous automation didn't touch. The historical reassurance that "automation only replaces routine work" needs revising.
 
 ### Roles Under Pressure
 
@@ -67,7 +67,7 @@ Were differentiating 3 years ago; are baseline now for knowledge workers:
 
 Skills that are *newly* differentiating:
 
-- **Building AI-powered tools**: Taking the API and building something — even internal tooling. See [building-with-claude-api.md](./building-with-claude-api.md).
+- **Building AI-powered tools**: Taking the API and building something — even internal tooling. See [building-with-claude-api.md](../tech/ai/building-with-claude-api.md).
 - **Domain expertise + AI fluency combined**: Scarcer and more valuable than either alone.
 - **Evaluation and quality judgment**: As AI generates more, the human value is increasingly in discernment — knowing what's good.
 
@@ -94,7 +94,7 @@ The goal isn't to fight automation — it's to move your own work toward bucket 
 1. **Run the three-bucket exercise** on your current role. Be honest about what you actually spend time on that AI can do.
 2. **Read your sector's specific automation exposure.** Goldman Sachs's 2023 AI jobs report and McKinsey's automation assessments are worth reading — the direction holds even if specific numbers shift.
 3. **Identify one skill in bucket 3** that you can deepen. That's where specialization investment returns most.
-4. **Get one AI tool working in your daily workflow this week.** See [ai-productivity-stack.md](./ai-productivity-stack.md).
+4. **Get one AI tool working in your daily workflow this week.** See [ai-productivity-stack.md](../tech/ai/ai-productivity-stack.md).
 
 ## Common Mistakes
 
@@ -111,14 +111,14 @@ The goal isn't to fight automation — it's to move your own work toward bucket 
 - *McKinsey Global Institute AI automation reports* — free on their site; the most rigorous sector-by-sector task-exposure analysis
 - *Goldman Sachs "The Potentially Large Effects of Artificial Intelligence on Economic Growth" (2023)* — sector-level exposure estimates with real data; starts the conversation
 - *The Work of Nations* — Robert Reich (1991) — dated but the symbolic analyst / in-person service worker framing maps cleanly onto AI exposure
-- [labor-economics.md](../../economics/labor-economics.md) — task-based model and job polarization framework behind this file
+- [labor-economics.md](../economics/labor-economics.md) — task-based model and job polarization framework behind this file
 
 ## Connections
 
-- [labor-economics.md](../../economics/labor-economics.md) — the task-based model and job polarization framework; automation history provides calibration for this round
-- [ai-ecosystem.md](./ai-ecosystem.md) — understanding what current AI can do is the input to understanding which tasks it automates
-- [finance/career-positioning-ai-era.md](../../finance/career-positioning-ai-era.md) — the strategic layer: how to position your career given this map
-- [building-with-claude-api.md](./building-with-claude-api.md) — the skill that currently most differentiates engineers in the AI job market
+- [labor-economics.md](../economics/labor-economics.md) — the task-based model and job polarization framework; automation history provides calibration for this round
+- [ai-ecosystem.md](../tech/ai/ai-ecosystem.md) — understanding what current AI can do is the input to understanding which tasks it automates
+- [finance/career-positioning-ai-era.md](../finance/career-positioning-ai-era.md) — the strategic layer: how to position your career given this map
+- [building-with-claude-api.md](../tech/ai/building-with-claude-api.md) — the skill that currently most differentiates engineers in the AI job market
 
 ## Status
 - [ ] Initial file written

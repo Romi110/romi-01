@@ -285,104 +285,7 @@ The workflow: describe in English → review output → run. Keep the review ste
 
 ## Automation on macOS
 
-### Python + Ollama API — The Foundation
-
-One function covers everything:
-
-```python
-import requests
-
-def ask(prompt, model="llama3.1:8b", system=None):
-    messages = []
-    if system:
-        messages.append({"role": "system", "content": system})
-    messages.append({"role": "user", "content": prompt})
-    
-    r = requests.post("http://localhost:11434/api/chat",
-        json={"model": model, "messages": messages, "stream": False})
-    return r.json()["message"]["content"]
-
-# Examples
-summary = ask(f"Summarize this git diff in plain English:\n{diff_text}")
-script = ask("Write a Python script that monitors disk usage and sends a desktop notification when any volume is above 90%")
-review = ask(f"Review this bash script for bugs:\n{script_text}", 
-             system="You are a senior DevOps engineer. Be direct. List problems only.")
-```
-
-### launchd — macOS's cron Replacement
-
-macOS uses launchd instead of cron for scheduled tasks. You write a `.plist` file and load it with `launchctl`. It's more verbose than cron but more reliable — it handles machine sleep/wake and missed jobs better.
-
-**Example: run a Python script every morning at 7am**
-
-Create `~/Library/LaunchAgents/com.romi.morning-summary.plist`:
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
-    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <key>Label</key>
-    <string>com.romi.morning-summary</string>
-    <key>ProgramArguments</key>
-    <array>
-        <string>/usr/bin/python3</string>
-        <string>/Users/romi/scripts/morning-summary.py</string>
-    </array>
-    <key>StartCalendarInterval</key>
-    <dict>
-        <key>Hour</key>
-        <integer>7</integer>
-        <key>Minute</key>
-        <integer>0</integer>
-    </dict>
-    <key>StandardOutPath</key>
-    <string>/tmp/morning-summary.log</string>
-    <key>StandardErrorPath</key>
-    <string>/tmp/morning-summary-error.log</string>
-</dict>
-</plist>
-```
-
-Load it:
-```bash
-launchctl load ~/Library/LaunchAgents/com.romi.morning-summary.plist
-launchctl list | grep romi   # verify it's loaded
-```
-
-Cron still works on macOS if you prefer the syntax — `crontab -e` — but launchd handles sleep/wake more reliably. For anything time-sensitive, use launchd.
-
-### macOS Shortcuts + Ollama
-
-Apple Shortcuts can call shell scripts, which can call Ollama. This lets you trigger LLM tasks from a keyboard shortcut, menu bar, or Siri.
-
-In Shortcuts: New Shortcut → Add Action → "Run Shell Script" → set to `/bin/zsh` → write:
-
-```bash
-input=$(pbpaste)  # grab clipboard content
-result=$(curl -s http://localhost:11434/api/generate \
-    -d "{\"model\":\"llama3.1:8b\",\"prompt\":\"Summarize this in 3 bullets:\\n$input\",\"stream\":false}" \
-    | python3 -c "import sys,json; print(json.load(sys.stdin)['response'])")
-echo "$result" | pbcopy  # put result on clipboard
-osascript -e "display notification \"Summary copied to clipboard\" with title \"Ollama\""
-```
-
-Assign a keyboard shortcut to it. Now: select text anywhere, hit your shortcut, get a summary on your clipboard. No cloud, no API call, no subscription.
-
-### macOS Notification from Scripts
-
-```python
-import subprocess
-
-def notify(title, message):
-    subprocess.run([
-        "osascript", "-e",
-        f'display notification "{message}" with title "{title}"'
-    ])
-
-notify("Script complete", "Processed 47 files")
-```
+The payoff of a local model is scripting it: a single Python function against the Ollama API, scheduled with `launchd`, triggered from Shortcuts, reporting back through notifications. All of it is in [ollama-automation-scripting.md](../ai/ollama-automation-scripting.md).
 
 ---
 
@@ -473,7 +376,7 @@ Start with the Mac Studio M4 Max 64GB (~$2,399). Don't cheap out on memory — t
 
 - [linux-ai-workstation.md](linux-ai-workstation.md) — the parallel guide covering Linux/NVIDIA path and a hardware comparison between both platforms
 - [homelab-overview.md](homelab-overview.md) — broader homelab context: if you run a Mac as your AI workstation alongside a Proxmox/NAS setup, these integrate
-- [quality-life-upgrades.md](../consumerism/quality-life-upgrades.md) — digital infrastructure; a local AI workstation is the highest-leverage tool on that list
+- [quality-life-upgrades.md](../../consumerism/quality-life-upgrades.md) — digital infrastructure; a local AI workstation is the highest-leverage tool on that list
 
 ---
 

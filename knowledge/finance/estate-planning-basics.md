@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Estate Planning Basics
 *The legal documents that protect your assets and your people if you're incapacitated or dead — most people at 28 have none of them.*
 

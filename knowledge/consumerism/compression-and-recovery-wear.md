@@ -91,7 +91,7 @@ Check the mmHg rating explicitly — "compression" as a marketing word on a garm
 ## Connections
 
 - [health/programming-a-training-block.md](../health/programming-a-training-block.md) — The deload and recovery structure this file adds a small, low-effort layer on top of
-- [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Active recovery and mobility work that does more for recovery than compression wear, but pairs well with it
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — Active recovery and mobility work that does more for recovery than compression wear, but pairs well with it
 - [walking-shoe-guide.md](walking-shoe-guide.md) — Same evidence-first approach applied to footwear support instead of circulatory support
 - [travel/travel-gear.md](../travel/travel-gear.md) — Compression socks for long-haul flights, the other major use case beyond post-workout recovery
 

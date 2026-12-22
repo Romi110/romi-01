@@ -64,7 +64,7 @@ After the proposals:
 
 ## Tone and Constraints
 
-- Don't re-propose anything already in CATALOG.md (whether checked or unchecked).
+- Don't re-propose anything already in CATALOG.md or BACKLOG.md (whether checked or unchecked).
 - Don't propose files just to fill a category — every proposal should earn its place.
 - Proposals for NJ-specific files (land use, ecology, energy regulations) should be flagged as high-value given Romi's location and goals.
 - If a category is already well-covered, say so instead of padding it with weak proposals.
@@ -74,5 +74,5 @@ After the proposals:
 ## After Output
 
 1. User reviews and picks which proposals to accept
-2. Accepted proposals get added to `knowledge/CATALOG.md` under the right category
+2. Accepted proposals get added to `knowledge/CATALOG.md` under the right category — up to 5 open `[ ]` entries per domain; the rest go to that domain in `BACKLOG.md`
 3. Run `@prompts/deep-dive.md [topic]` on whichever file to write next

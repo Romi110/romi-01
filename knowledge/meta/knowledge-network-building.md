@@ -5,7 +5,7 @@
 
 ## What Is It
 
-A knowledge network is the set of people, publications, and communities you rely on to stay informed and to encounter ideas you wouldn't find on your own. Books are the foundation — covered in [reading-deeply.md](./reading-deeply.md). This file is about the live layer: real-time sources that update, react, and debate.
+A knowledge network is the set of people, publications, and communities you rely on to stay informed and to encounter ideas you wouldn't find on your own. Books are the foundation — covered in [reading-deeply.md](../mind/reading-deeply.md). This file is about the live layer: real-time sources that update, react, and debate.
 
 The network matters because most important ideas and developments reach you through people before they reach you through formal writing. The person who identifies a trend in their niche 18 months before it becomes a book is more valuable to track than the book itself.
 

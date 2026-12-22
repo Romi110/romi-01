@@ -148,10 +148,10 @@ Plan mode is a forcing function: you see the whole approach before it runs, whic
 
 ## Connections
 
-- [vscode-claude-workflow.md](../meta/vscode-claude-workflow.md) — the IDE layer on top of Claude Code; extension-specific behaviors and the @-reference system
-- [prompt-engineering.md](../meta/prompt-engineering.md) — skills are hardened prompts; same principles apply, plus the structure of system prompts
+- [vscode-claude-workflow.md](../../meta/vscode-claude-workflow.md) — the IDE layer on top of Claude Code; extension-specific behaviors and the @-reference system
+- [prompt-engineering.md](../../meta/prompt-engineering.md) — skills are hardened prompts; same principles apply, plus the structure of system prompts
 - [building-with-claude-api.md](./building-with-claude-api.md) — when Claude Code isn't enough: building autonomous agents using the API directly
-- [using-this-system.md](../meta/using-this-system.md) — how this repo is set up to work with Claude Code
+- [using-this-system.md](../../meta/using-this-system.md) — how this repo is set up to work with Claude Code
 
 ## Status
 - [ ] Initial file written

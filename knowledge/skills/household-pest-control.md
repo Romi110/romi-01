@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Household Pest Control
 *Keep pests out of the house through exclusion first, sanitation second, and treatment only where necessary*
 

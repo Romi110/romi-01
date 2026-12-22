@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Asset Protection
 *Structuring your finances and entities so a lawsuit or creditor claim can't wipe out what you've built*
 

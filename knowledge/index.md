@@ -105,7 +105,7 @@ hide:
 <a href="art/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Art</span></a>
 <a href="energy/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Energy</span></a>
 <a href="sports/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Sports</span></a>
-<a href="manga/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Manga</span></a>
+<a href="career/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Career</span></a>
 <a href="meta/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Meta</span></a>
 <a href="roma/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Roma</span></a>
 
@@ -132,7 +132,7 @@ hide:
 <a href="art/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Art</span></a>
 <a href="energy/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Energy</span></a>
 <a href="sports/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Sports</span></a>
-<a href="manga/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Manga</span></a>
+<a href="career/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Career</span></a>
 <a href="meta/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Meta</span></a>
 <a href="roma/" class="topic-row"><span class="topic-sym">◆</span><span class="topic-name">Roma</span></a>
 

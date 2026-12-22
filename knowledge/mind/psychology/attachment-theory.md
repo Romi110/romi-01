@@ -137,7 +137,7 @@ The mechanism: when your internal expectations (partners will leave / intimacy i
 - [psychology/personality-psychology.md](personality-psychology.md) — neuroticism correlates with anxious attachment; low agreeableness with avoidant; the traits interact with style
 - [psychology/social-psychology.md](social-psychology.md) — social belonging is a fundamental human need; attachment theory is the developmental story of how that need gets wired
 - [psychology/motivation-and-drive.md](motivation-and-drive.md) — connection and relatedness are foundational to self-determination theory; attachment security affects how freely people pursue autonomy
-- [mind/identity-and-behavior.md](../mind/identity-and-behavior.md) — the internal working model in attachment theory is a form of identity — a story about self and others that drives behavior
+- [mind/identity-and-behavior.md](../identity-and-behavior.md) — the internal working model in attachment theory is a form of identity — a story about self and others that drives behavior
 
 ## Status
 - [x] Initial file written

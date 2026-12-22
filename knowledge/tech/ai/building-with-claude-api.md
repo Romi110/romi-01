@@ -205,7 +205,7 @@ The progression: single call → multi-turn → tool use → agent loop.
 ## Connections
 
 - [how-claude-works.md](./how-claude-works.md) — understanding transformers, context windows, and temperature explains why API behavior is what it is
-- [prompt-engineering.md](../meta/prompt-engineering.md) — system prompts and tool descriptions are prompts; same principles apply directly
+- [prompt-engineering.md](../../meta/prompt-engineering.md) — system prompts and tool descriptions are prompts; same principles apply directly
 - [claude-code-workflow.md](./claude-code-workflow.md) — Claude Code is itself an agent loop built on this API; understanding the API explains how Claude Code works under the hood
 
 ## Status

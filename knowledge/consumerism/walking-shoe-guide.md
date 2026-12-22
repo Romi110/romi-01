@@ -13,7 +13,7 @@ This is a buying guide for shoes built to support daily walking specifically —
 
 ## Why It Matters
 
-Feet are the base of the kinetic chain — poor footwear compounds upward into knee, hip, and lower back strain, and you carry that compounding cost through every kettlebell session, every hike, every day at a desk job that already limits how much you move. [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) covers joint mobility work; this file covers the daily-worn equipment that either supports or undermines that work between sessions. Getting this right once — rather than replacing shoes reactively when your feet start hurting — is the self-reliant, front-loaded version of foot health, the same logic as [buy-it-for-life.md](buy-it-for-life.md) applied to biomechanics instead of durability.
+Feet are the base of the kinetic chain — poor footwear compounds upward into knee, hip, and lower back strain, and you carry that compounding cost through every kettlebell session, every hike, every day at a desk job that already limits how much you move. [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) covers joint mobility work; this file covers the daily-worn equipment that either supports or undermines that work between sessions. Getting this right once — rather than replacing shoes reactively when your feet start hurting — is the self-reliant, front-loaded version of foot health, the same logic as [buy-it-for-life.md](buy-it-for-life.md) applied to biomechanics instead of durability.
 
 ---
 
@@ -101,7 +101,7 @@ These are starting points, not prescriptions — the fitting process below is wh
 ## Connections
 
 - [buy-it-for-life.md](buy-it-for-life.md) — Covers durability and construction (Goodyear welt, resoling, leather quality) for boots and dress shoes; this file covers the biomechanical support question for daily walking footwear specifically, which is a separate axis from durability
-- [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Joint mobility work that footwear choice either supports or undermines between sessions
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — Joint mobility work that footwear choice either supports or undermines between sessions
 - [health/strength-training-fundamentals.md](../health/strength-training-fundamentals.md) — Foot and ankle stability under load connects directly to how a shoe's heel counter and flex point perform during kettlebell and mace work
 - [outdoors/nj-trails-and-parks.md](../outdoors/nj-trails-and-parks.md) — Where the walking mileage this guide is optimizing for actually happens
 

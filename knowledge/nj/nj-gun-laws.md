@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # New Jersey Gun Laws
 *What NJ actually requires to own, purchase, transport, and carry firearms — step by step*
 

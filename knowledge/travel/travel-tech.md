@@ -5,7 +5,7 @@
 
 ## What Is It
 
-Travel tech is the set of digital tools and setups that solve specifically travel problems: staying connected without a crippling roaming bill, finding your way without signal, communicating across a language barrier, and not losing your photos if a phone is lost or stolen. None of this is the homelab/AI infrastructure covered elsewhere in the wiki's [Tech](../CATALOG.md) domain — this is travel-specific and largely about phone configuration and a handful of apps, not hardware builds.
+Travel tech is the set of digital tools and setups that solve specifically travel problems: staying connected without a crippling roaming bill, finding your way without signal, communicating across a language barrier, and not losing your photos if a phone is lost or stolen. None of this is the homelab/AI infrastructure covered elsewhere in the wiki's [Tech](../tech/index.md) domain — this is travel-specific and largely about phone configuration and a handful of apps, not hardware builds.
 
 Power bank rules, in-flight electronics, and TSA battery limits are already covered in [flying-guide.md](flying-guide.md) — this file picks up everything else.
 

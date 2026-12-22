@@ -101,7 +101,7 @@ Thermodynamics governs how heat moves and how it converts to work. Four laws und
 
 ## Connections
 
-- [energy/solar-basics.md](../energy/solar-basics.md) — thermodynamics and efficiency limits applied to solar systems directly
+- [energy/solar-basics.md](../energy/solar-panels.md) — thermodynamics and efficiency limits applied to solar systems directly
 - [science/basic-chemistry.md](basic-chemistry.md) — chemistry and physics overlap in thermochemistry; oxidation and combustion are both
 - [science/ecology-basics.md](ecology-basics.md) — energy flow through ecosystems is applied thermodynamics (the 10% rule is a consequence of efficiency limits)
 - [farming/soil-building.md](../farming/soil-building.md) — "carbon in soil is carbon out of atmosphere" and compost heat are physical/thermodynamic phenomena

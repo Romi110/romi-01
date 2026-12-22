@@ -236,7 +236,7 @@ The Yonko (Four Emperors — the four most powerful pirates in the New World) be
 
 ## Connections
 
-- [manga/one-piece-ending-theory.md](one-piece-ending-theory.md) — How the story resolves: the One Piece's identity, Imu, the final war, and every major plot hole closed
+- [writing/one-piece-ending-theory.md](one-piece-ending-theory.md) — How the story resolves: the One Piece's identity, Imu, the final war, and every major plot hole closed
 - [philosophy/stoicism.md](../philosophy/stoicism.md) — The "inherited will" theme in One Piece (a person's dream lives on in others after death) is a direct narrative parallel to Stoic ideas about virtue and legacy
 - [mind/systems-thinking.md](../mind/systems-thinking.md) — One Piece's world is a deeply interlocked political system; reading it through systems thinking reveals how Oda structures cause and effect across hundreds of chapters
 

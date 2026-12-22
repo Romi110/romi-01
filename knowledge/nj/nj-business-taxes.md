@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Business Taxes
 *Every tax a retail business in New Jersey owes, when it's due, and how to minimize it legally*
 

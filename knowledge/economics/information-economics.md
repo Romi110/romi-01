@@ -53,7 +53,7 @@ Where it shows up:
 
 If you have a favorable characteristic that a buyer can't verify, you can sometimes credibly communicate it through an action that would be costly for someone without that characteristic to imitate. This is signaling.
 
-Michael Spence formalized this in the context of education and hiring — covered in [labor-economics.md](../labor-economics.md). The key insight: a signal is credible only if it's costly enough for the "wrong" type to make it not worth faking.
+Michael Spence formalized this in the context of education and hiring — covered in [labor-economics.md](labor-economics.md). The key insight: a signal is credible only if it's costly enough for the "wrong" type to make it not worth faking.
 
 Beyond hiring, signaling is pervasive:
 

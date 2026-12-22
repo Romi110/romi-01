@@ -25,76 +25,19 @@ The common thread: the return on investment is distributed across hundreds or th
 
 ## Home Air Quality
 
-Indoor air quality is typically 2–5x worse than outdoor air. You spend the majority of your life inside. This is the highest-leverage invisible upgrade most households don't make.
-
-### Air Purifiers
-
-- **Coway AP-1512HH (Korea)** — The benchmark entry-level air purifier. True HEPA filter + activated carbon, 360 sq ft coverage, auto mode adjusts to air quality. ~$100. The "buy this and stop researching" recommendation for bedrooms and small living spaces.
-- **Winix 5500-2 (Korea)** — Larger room coverage (360 sq ft), plasma wave technology, washable pre-filter. ~$160. Better for main living spaces.
-- **IQAir HealthPro Plus (Switzerland/USA)** — The medical-grade option, ~$900. Used in hospitals and clinics. HyperHEPA filtration down to 0.003 microns (10x smaller than standard HEPA). For anyone with serious allergies, asthma, or who wants the best available.
-- **Levoit Core 300 (USA/China)** — Compact bedroom option, very quiet at low settings. ~$100. Best for a bedroom where noise is a concern.
-
-**What to actually buy**: One Coway or Winix in the main living area, one Levoit in the bedroom. Total ~$200–$250. Impact: noticeably better sleep, fewer allergy symptoms, less dust buildup.
-
-### CO2 and Air Quality Monitors
-
-CO2 levels above 1,000 ppm visibly impair cognitive function. Most offices and closed rooms exceed this regularly. Knowing your levels is the first step.
-
-- **Aranet4 (Latvia)** — The benchmark CO2 monitor. NDIR sensor (accurate; not the cheap electrochemical type), Bluetooth to phone, e-ink display. ~$250. Used in schools, offices, and by people who take indoor air seriously. Shows CO2, temperature, humidity, and atmospheric pressure. The single best environmental monitor for most people.
-- **Airthings Wave Plus (Norway)** — Adds radon detection to CO2, VOC, humidity, and temperature. ~$250. If you're in an older home, radon testing matters — it's the second-leading cause of lung cancer in the US and NJ has elevated geological radon risk. This or a dedicated radon detector belongs in any home.
-
-### Humidity Control
-
-- **Levoit OasisMist 450S Humidifier** — For winter: most homes in NJ drop to 20–30% RH with forced heat. Ideal is 40–50%. Low humidity causes dry skin, worse sleep, increased viral transmission. ~$80. Smart humidifier with auto mode that targets a set humidity level.
-- **hOmeLabs 4,500 sq ft Dehumidifier** — For summer: NJ humidity causes mold risk in basements. ~$220. Energy Star, auto-shutoff when full, continuous drain option.
+Indoor air is typically 2–5x worse than outdoor air. Purifiers, CO2/particulate monitors, and humidity control are covered in [home-air-quality.md](home-air-quality.md).
 
 ---
 
 ## Water Quality
 
-Tap water is safe to drink in most US municipalities but contains chlorine, chloramine, microplastics, and in older homes, lead. Filtering is cheap; ignoring it is not free.
-
-### Countertop and Under-sink
-
-- **Brita Longlast+ (USA)** — Filters 120 gallons per filter (3x standard Brita), reduces lead by 99%, reduces chlorine, benzene, and particulates. ~$30 pitcher + $18 per filter. The minimum viable solution.
-- **Clearly Filtered Pitcher (USA)** — Removes 230+ contaminants including fluoride, heavy metals, and pharmaceuticals. ~$90 pitcher, ~$60 per filter/100 gallons. More thorough than Brita; NSF-tested.
-- **APEC ROES-50 Reverse Osmosis (USA)** — Under-sink 5-stage RO system. Removes 99%+ of all dissolved solids, heavy metals, fluoride, chloramines, pharmaceuticals. ~$200 installed. The definitive solution for drinking and cooking water. Remineralization stage recommended if going full RO.
-- **Berkey (USA)** — Gravity-fed countertop filter, no electricity or installation, portable. ~$300 for a Big Berkey (2.25 gallons). Ideal for a rental or someone who wants no installation. Filters to 0.2 microns.
-
-### Shower Filter
-
-- **Aquasana AQ-4100 Shower Filter** — Reduces chlorine and chloramine from shower water. Hot water opens pores and increases absorption; this matters more than people realize for skin and hair. ~$60. Connects in-line on existing shower head.
+Tap water in most US municipalities is safe but carries chlorine, chloramine, microplastics, and in older homes, lead. Filters by type, NJ water specifics, and what to test for are covered in [home-water-filtration.md](home-water-filtration.md).
 
 ---
 
 ## Sleep Environment
 
-The sleep-science.md file covers the science. This covers the products that change the physical environment.
-
-### Blackout Curtains
-
-- **Deconovo Blackout Curtains** — Thermal blackout, widely tested, $30–$60 per window. Not glamorous but genuinely block 99%+ of light. The single highest-impact sleep environment purchase.
-- **NICETOWN Blackout** — Same tier, similar price. Look for grommet-top panels that extend 4–6 inches beyond the window frame on each side to prevent light seep.
-
-### White Noise / Sound
-
-- **LectroFan Classic (USA)** — 20 non-looping sound options (white, pink, brown noise; fan sounds), very small, memory function remembers your last setting. ~$50. Better than a phone app because it doesn't require a screen and doesn't loop.
-- **Marpac Dohm (USA)** — Mechanical white noise: an actual fan motor, adjustable tone and volume. ~$45. The physical fan sound is different from digital generation — some people find it more natural.
-
-### Light Management
-
-- **Sunrise Alarm Clock — Hatch Restore 2** — Gradually increases light to wake you with a simulated sunrise (20–30 minutes). Far less jarring than an alarm; clinically shown to improve morning mood and cortisol response. ~$200. Connects to phone for sleep-routine sounds. Worth it if morning grogginess is a consistent problem.
-- **Philips SmartSleep Wake-Up Light HF3520** — The alternative at ~$100. Less polished app; same core sunrise function. Better value for anyone who doesn't need the full Hatch ecosystem.
-
-### Sleep Mask
-
-- **Manta Sleep Mask** — Contoured cups over each eye mean no pressure on eyelids, no smearing eye cream, total blackout regardless of face shape. ~$35. For anyone who travels or can't fully control their room's light.
-
-### Temperature
-
-- **Eight Sleep Pod Cover** — The expensive option (~$2,000): water-cooled/heated mattress cover with precise temperature regulation by side, sleep tracking, alarm. Serious investment that changes sleep quality dramatically for people who sleep hot or cold.
-- **ChiliSleep OOLER** — Similar concept, ~$700. Less polished app, same core function. Best-in-class for temperature regulation if budget allows.
-- **Simpler answer**: A quality wool or linen duvet that breathes — Buffy or Saatva linen — solves most temperature issues for ~$150.
+Blackout, sound, temperature, and bedding products are covered in [sleep-environment.md](sleep-environment.md); the science behind them is in [sleep-science.md](../health/sleep-science.md).
 
 ---
 
@@ -291,9 +234,6 @@ Each section above has enough depth for its own dedicated file. In priority orde
 
 | File | Why Now |
 |------|---------|
-| `consumerism/home-air-and-water.md` | Daily health impact; silent, invisible, high ROI |
-| `consumerism/ergonomics-and-workspace.md` | Tech professional sitting 8hr/day — compound health impact over years |
-| `consumerism/sleep-environment.md` | Connects to sleep-science.md; the products side of that file |
 | `consumerism/emergency-preparedness-gear.md` | NJ coastal/storm risk; need it before you need it |
 | `consumerism/digital-infrastructure.md` | Password manager, backup, UPS — surprisingly few people have any of this in place |
 | `consumerism/health-monitoring.md` | Oura, blood pressure, the data infrastructure for health |

@@ -1,47 +1,42 @@
 # Mind Catalog
 
-*What exists and what's planned. `[x]` = written, `[ ]` = next.*
+*What exists and what's planned. `[x]` = written, `[ ]` = next (max 5 per domain; the rest wait in `BACKLOG.md`).*
 *Use `@prompts/deep-dive.md [topic]` to generate any file.*
 
 ---
 
-- [x] daily-foundation
+- [ ] attention-management — Physiology of attention, why focus degrades, restoration vs distraction — the foundation deep-work builds on
+- [ ] bayesian-reasoning — Bayes' theorem in full: prior/posterior math, base rate application, belief updating in practice
 - [x] building-discipline
+- [x] cognitive-biases
+- [x] critical-thinking
+- [x] daily-foundation
+- [x] decision-making
+- [ ] deep-work — Cal Newport's framework: structuring focused work sessions
+- [x] emotional-intelligence
+- [x] emotional-regulation
+- [x] epistemology
+- [x] flow-state
+- [x] formal-logic
 - [x] habit-design
 - [x] identity-and-behavior
-- [x] decision-making
-- [x] power-and-influence
-- [x] statecraft-and-strategy
-- [x] psychology-of-power
-- [x] war-and-military-strategy
-- [x] propaganda-and-mass-persuasion
+- [ ] information-diet — Curating what information enters your mind: the case against passive news consumption, primary sources vs. commentary, building reading habits that compound rather than degrade
+- [x] meditation-practice
 - [x] mental-models
-- [x] flow-state
-- [x] systems-thinking
-- [x] reading-deeply
-- [x] psychology/psychology-overview
-- [x] psychology/personality-psychology
-- [x] psychology/social-psychology
+- [x] negotiation-basics
+- [x] power-and-influence
+- [ ] predicate-logic — First-order logic: quantifiers, predicates, multi-variable proofs; extends formal-logic into mathematics and CS foundations
+- [x] propaganda-and-mass-persuasion
+- [x] psychology-of-power
+- [x] psychology/attachment-theory
 - [x] psychology/behavioral-psychology
 - [x] psychology/cognitive-psychology
-- [x] psychology/attachment-theory
 - [x] psychology/motivation-and-drive
-- [x] meditation-practice
-- [x] cognitive-biases
-- [x] emotional-regulation
-- [x] negotiation-basics
-- [x] emotional-intelligence
-- [x] critical-thinking
-- [x] epistemology
+- [x] psychology/personality-psychology
+- [x] psychology/psychology-overview
+- [x] psychology/social-psychology
+- [x] reading-deeply
 - [x] rhetoric
-- [x] formal-logic
-- [ ] Bayesian-reasoning — Bayes' theorem in full: prior/posterior math, base rate application, belief updating in practice
-- [ ] information-diet — Curating what information enters your mind: the case against passive news consumption, primary sources vs. commentary, building reading habits that compound rather than degrade
-- [ ] predicate-logic — First-order logic: quantifiers, predicates, multi-variable proofs; extends formal-logic into mathematics and CS foundations
-- [ ] learning-how-to-learn — Memory, spaced repetition, Feynman technique, retrieval practice
-- [ ] journaling-practice — Writing as thinking tool: Stoic evening review, morning pages, prompts that produce insight not just logging
-- [ ] stress-management — Nervous system basics, what works, what's marketing
-- [ ] deep-work — Cal Newport's framework: structuring focused work sessions
-- [ ] attention-management — Physiology of attention, why focus degrades, restoration vs distraction — the foundation deep-work builds on
-- [ ] abnormal-psychology — Mental disorders: what they are, how they develop, everyday manifestation
-- [ ] developmental-psychology — Piaget, Erikson, lifespan development
+- [x] statecraft-and-strategy
+- [x] systems-thinking
+- [x] war-and-military-strategy

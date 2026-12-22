@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Local Politics & Civic Involvement
 *The mechanics of actually participating in local government — showing up, speaking up, and holding a seat*
 
@@ -9,7 +14,7 @@ Local politics is the set of decisions made at the municipal (town/township) and
 
 Getting involved means anything from attending a planning board meeting once, to sitting on a volunteer advisory committee, to running for town council. The barriers are lower than most people assume — most local boards are chronically understaffed with engaged citizens, and elected offices are often won with a few hundred votes.
 
-This file is the operational companion to [how-government-works.md](how-government-works.md), which covers the structural theory. This one covers the actual doing.
+This file is the operational companion to [how-government-works.md](../geopolitics/how-government-works.md), which covers the structural theory. This one covers the actual doing.
 
 ## Why It Matters
 
@@ -162,7 +167,7 @@ The meeting agenda is published in advance — usually on the municipal website 
 
 ## Connections
 
-- [civics/how-government-works.md](how-government-works.md) — structural overview of local, state, and federal government; this file is the operational companion to that one
+- [civics/how-government-works.md](../geopolitics/how-government-works.md) — structural overview of local, state, and federal government; this file is the operational companion to that one
 - [farming/self-sustainable-farming.md](../farming/self-sustainable-farming.md) — local zoning, Right to Farm Act, and agricultural board involvement are directly relevant to small-scale farming goals
 - [energy/diy-renewable-energy.md](../energy/diy-renewable-energy.md) — local permits and NJ net metering rules are municipal and state-level matters; knowing how to engage speeds up solar and energy projects
 - [mind/decision-making.md](../mind/decision-making.md) — inversion and pre-mortem apply to how you assess whether civic engagement is worth your time in any given situation

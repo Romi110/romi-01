@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Tax Optimization
 *Using the tax code as designed — accounts, timing, and structure that legally minimize what you owe over a lifetime*
 

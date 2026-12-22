@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # NJ Pinelands Regulations
 *The Pinelands Commission, what it controls, and what it means for any land decision in southern NJ*
 

@@ -22,7 +22,6 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.sections
     - navigation.indexes
     - navigation.top
     - navigation.footer
@@ -37,8 +36,7 @@ theme:
 plugins:
   - search:
       lang: en
-  - tags:
-      tags_file: tags.md
+  - tags
 
 markdown_extensions:
   - tables
@@ -64,38 +62,10 @@ markdown_extensions:
   - md_in_html
   - admonition
 
-nav:
-  - Home: index.md
-  - Tags: tags.md
-  - Art: art/
-  - Consumerism: consumerism/
-  - Cooking: cooking/
-  - Design: design/
-  - Economics: economics/
-  - Energy: energy/
-  - Farming: farming/
-  - Finance: finance/
-  - Geopolitics: geopolitics/
-  - Health: health/
-  - Hindi: hindi/
-  - History: history/
-  - Manga: manga/
-  - Mathematics: mathematics/
-  - Meta: meta/
-  - Mind: mind/
-  - Movement: movement/
-  - New Jersey: nj/
-  - Outdoors: outdoors/
-  - Philosophy: philosophy/
-  - Relationships: relationships/
-  - Roma: roma/
-  - Science: science/
-  - Skills: skills/
-  - Sports: sports/
-  - Tech: tech/
-  - Travel: travel/
-  - Video: video/
-  - Writing: writing/
+# No nav: block — the sidebar is generated from the knowledge/ folders (alphabetical).
+# Section titles, CATALOG hiding, and Tags placement are handled in hooks/site_hooks.py.
+hooks:
+  - hooks/site_hooks.py
 
 extra_css:
   - stylesheets/extra.css

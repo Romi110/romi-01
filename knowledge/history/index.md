@@ -21,6 +21,7 @@ Civilizations, cold war, empires, military history.
 - [Japan History](japan-history.md)
 - [Kingship And Monarchy](kingship-and-monarchy.md)
 - [Korea History](korea-history.md)
+- [Money Creation and Financialization](money-creation-and-financialization.md)
 - [Mongol Empire](mongol-empire.md)
 - [Mughal Empire](mughal-empire.md)
 - [Ottoman Empire](ottoman-empire.md)

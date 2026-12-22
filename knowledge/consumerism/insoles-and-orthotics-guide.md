@@ -101,7 +101,7 @@ OTC insoles lose structural support well before they look worn — the compressi
 ## Connections
 
 - [walking-shoe-guide.md](walking-shoe-guide.md) — The shoe-level biomechanics this file assumes; insoles are the layer inside that guide's shoe recommendations, not a replacement for getting the shoe right
-- [health/mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Calf and plantar fascia mobility work that resolves a share of foot pain insoles alone can't fix
+- [movement/mobility-and-flexibility.md](../movement/mobility-and-flexibility.md) — Calf and plantar fascia mobility work that resolves a share of foot pain insoles alone can't fix
 
 ---
 

@@ -12,7 +12,6 @@ Nutrition, fitness, sleep, gut health, longevity.
 - [Freezer Meal Prep](freezer-meal-prep.md)
 - [Holistic Health Practices](holistic-health-practices.md)
 - [Meal Prep](meal-prep.md)
-- [Mobility And Flexibility](mobility-and-flexibility.md)
 - [Nutrition](nutrition.md)
 - [Programming A Training Block](programming-a-training-block.md)
 - [Seasonal Allergies](seasonal-allergies.md)

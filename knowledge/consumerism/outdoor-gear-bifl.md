@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Outdoor Gear: Buy It for Life
 *Quality gear for farming, hiking, and NJ outdoors — what to invest in once vs. what to replace, and the specific brands worth the spend.*
 

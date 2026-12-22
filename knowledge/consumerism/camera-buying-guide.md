@@ -158,7 +158,7 @@ The lens affects image quality more than the body. A good lens on a budget body 
 ## Connections
 
 - [video/vlogging-foundations.md](../video/vlogging-foundations.md) — the vlogging workflow, composition, audio, and when a dedicated camera is actually needed; start there before this file
-- [consumerism/travel-gear.md](travel-gear.md) — travel camera packing, bags, and what to carry in different contexts
+- [consumerism/travel-gear.md](../travel/travel-gear.md) — travel camera packing, bags, and what to carry in different contexts
 - [consumerism/outdoor-gear-bifl.md](outdoor-gear-bifl.md) — weather sealing and durability considerations for outdoor use
 
 ---

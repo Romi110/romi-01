@@ -1,5 +1,5 @@
 # Hindi Glossary — Pending Terms
-*Terms coined during translation or flagged by deep-dive.md that haven't been reviewed and merged into `context/hindi-glossary.md` yet.*
+*Terms coined during translation or flagged by deep-dive.md that haven't been reviewed and merged into `hindi/context/hindi-glossary.md` yet.*
 
 Run `@prompts/update-glossary.md` to process this file.
 

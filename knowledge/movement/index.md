@@ -5,5 +5,6 @@ Contemplative and martial physical practices — yoga, martial arts, climbing, a
 ---
 
 - [Boxing Fundamentals](boxing-fundamentals.md)
+- [Mobility and Flexibility](mobility-and-flexibility.md)
 - [Qigong Basics](qigong-basics.md)
 - [Yoga Fundamentals](yoga-fundamentals.md)

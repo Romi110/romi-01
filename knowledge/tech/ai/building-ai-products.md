@@ -142,7 +142,7 @@ For side projects and early-stage products, the lightly wrapped product is fine 
 - [building-with-claude-api.md](./building-with-claude-api.md) — the implementation layer: messages endpoint, tool use, agent patterns, cost management
 - [ai-ecosystem.md](./ai-ecosystem.md) — RAG, fine-tuning, and model selection; don't duplicate what's here
 - [side-projects-to-income.md](../../finance/side-projects-to-income.md) — the income model for productized AI services
-- [ai-job-market.md](./ai-job-market.md) — the market context for what AI products are valuable and who's building them
+- [ai-job-market.md](../../career/ai-job-market.md) — the market context for what AI products are valuable and who's building them
 
 ## Status
 - [ ] Initial file written

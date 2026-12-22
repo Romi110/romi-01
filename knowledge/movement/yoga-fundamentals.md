@@ -11,7 +11,7 @@ The physical practice is most useful when it connects to breath and attention �
 
 ## Why It Matters
 
-At 28 with a strength training background: yoga fills gaps that kettlebell and mace work don't cover — end-range control, spinal mobility in all planes, single-leg balance, and hip external rotation. It's not redundant with [mobility-and-flexibility.md](../health/mobility-and-flexibility.md); it's a practice system that develops those same joint ranges within a moving form rather than isolated drills.
+At 28 with a strength training background: yoga fills gaps that kettlebell and mace work don't cover — end-range control, spinal mobility in all planes, single-leg balance, and hip external rotation. It's not redundant with [mobility-and-flexibility.md](mobility-and-flexibility.md); it's a practice system that develops those same joint ranges within a moving form rather than isolated drills.
 
 The Stoic connection is legitimate. Patanjali's first definition: *chitta vritti nirodhah* — yoga is the stilling of the fluctuations of the mind. Holding a difficult position correctly demands exactly the kind of present-moment focus Stoics cultivated through contemplation. Distraction breaks form immediately.
 
@@ -109,7 +109,7 @@ Pranayama (breath control) is the fourth limb and has its own practice outside o
 
 ## Connections
 
-- [mobility-and-flexibility.md](../health/mobility-and-flexibility.md) — Yin yoga develops the same four priority joints (hips, T-spine, shoulders, ankles); this file is the practice system, that file is the drill framework
+- [mobility-and-flexibility.md](mobility-and-flexibility.md) — Yin yoga develops the same four priority joints (hips, T-spine, shoulders, ankles); this file is the practice system, that file is the drill framework
 - [breathwork.md](../health/breathwork.md) — Pranayama and ujjayi breath are the yogic form of breathwork; physiological mechanisms are identical
 - [holistic-health-practices.md](../health/holistic-health-practices.md) — Yoga is one thread in the Ayurvedic/holistic practice overview; this file is the deep-dive
 - [ayurveda-basics.md](../health/ayurveda-basics.md) — Yoga and Ayurveda share philosophical roots; dosha imbalances are often addressed through specific asana

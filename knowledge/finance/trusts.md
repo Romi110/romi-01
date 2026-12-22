@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Trusts
 *Legal structures that hold assets on behalf of beneficiaries — used for probate avoidance, asset protection, tax reduction, and controlled wealth transfer.*
 

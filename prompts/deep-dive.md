@@ -15,9 +15,9 @@ The user will name a topic. They may also say:
 
 **Cover the full width of the topic.** Go as deep as the topic is wide. A broad topic like "self-sustained farming" needs to cover all major areas at overview depth. A narrow topic like "hydroponics" goes deep on that one thing.
 
-**Keep files bounded.** If the topic needs more than ~8 sections or ~1500 words to cover properly, it's trying to be two files. Stop — write the parent file at overview depth, split off the overflowing area as a proposed sub-topic `[ ]` in CATALOG.md, and note it at the end. Depth lives in sub-topic files, not in one growing file.
+**Keep files bounded.** Target ≤ ~3000 words. If the topic will run past ~3500 words, ask the user before writing: give the expected length and whether it's a one-place reference work (timeline, comparison) that should stay whole. Write it long only on an explicit yes, then add it to the approved long files list in `CLAUDE.md`. Otherwise it's trying to be two files. Stop — write the parent file at overview depth, split off the overflowing area as a proposed sub-topic `[ ]` in CATALOG.md, and note it at the end. Depth lives in sub-topic files, not in one growing file.
 
-**Minimize redundancy.** Before writing, Grep `knowledge/CATALOG.md` for the topic name — do not read the full file. A `[x]` match means the file already exists — stop and tell the user. A `[ ]` match means it's planned — note it and proceed. No match — proceed.
+**Minimize redundancy.** Before writing, Grep `knowledge/CATALOG.md`, `knowledge/*/CATALOG.md`, and `BACKLOG.md` for the topic name — do not read the full files. A `[x]` match means the file already exists — stop and tell the user. A `[ ]` match means it's planned — note it and proceed. No match — proceed.
 
 Before writing the Core Concepts section, grep the 2–3 most related existing files for key concept names. If a concept is already well-explained in another file, write one sentence and link — do not re-explain it. The wiki compounds through links, not copies.
 
@@ -74,7 +74,9 @@ Skip anything generic or just famous.]
 ## Connections
 [Links to existing knowledge files where this topic intersects.
 Be specific about what the connection is, not just that one exists.
-Format: `[file-name.md](../category/file-name.md)` — [what the connection is]]
+Format: `[file-name.md](../category/file-name.md)` — [what the connection is]
+Linking to a planned (`[ ]`) topic is fine — the site renders it as "(planned)" until the file exists.
+Linking to anything else that doesn't exist breaks the build.]
 
 ## Status
 - [ ] Initial file written
@@ -96,12 +98,13 @@ Format: `[file-name.md](../category/file-name.md)` — [what the connection is]]
 
 ## After Writing
 
-1. Save to `knowledge/[category]/[topic-name].md`
-2. In `knowledge/CATALOG.md`: mark the entry `[x] topic-name` with no description (or add a new `[x] topic-name` line if it wasn't planned). Add any proposed sub-topics as `[ ] topic-name — short description` entries under the correct category. `[x]` entries never get descriptions — the file is the reference.
-3. **Domain coherence check** — scan the other files in the same folder. Do they all belong together? If any file in the folder feels like it belongs in a different domain, flag it: "Note: `[filename]` may fit better in `[other-domain]/`." Don't move it without asking — just name the mismatch.
-4. **Vocabulary flag** — check if the file's domain (e.g., `cooking/`, `sports/`, `mathematics/`) has coverage in `context/hindi-glossary.md`. If the domain is absent or sparse and the file introduces 5+ specialized terms with no obvious Hindi equivalents, append one line to `hindi/context/pending-terms.md`:
+1. Save to `knowledge/[category]/[topic-name].md`, and add `- [Title](topic-name.md)` to that domain's `index.md` at its A–Z position.
+2. In `knowledge/CATALOG.md` (or the domain's sub-catalog): mark the entry `[x] topic-name` with no description (or add a new `[x] topic-name` line if it wasn't planned; move it out of `BACKLOG.md` if it was there). Add proposed sub-topics as `[ ] topic-name — short description` under the correct domain — but a domain holds at most 5 `[ ]` entries; overflow goes to the same domain in `BACKLOG.md`. `[x]` entries never get descriptions — the file is the reference.
+3. If the file is New Jersey–specific but lives outside `nj/`, add front matter `tags: [nj]`.
+4. **Domain coherence check** — scan the other files in the same folder. Do they all belong together? If any file in the folder feels like it belongs in a different domain, flag it: "Note: `[filename]` may fit better in `[other-domain]/`." Don't move it without asking — just name the mismatch.
+5. **Vocabulary flag** — check if the file's domain (e.g., `cooking/`, `sports/`, `mathematics/`) has coverage in `hindi/context/hindi-glossary.md`. If the domain is absent or sparse and the file introduces 5+ specialized terms with no obvious Hindi equivalents, append one line to `hindi/context/pending-terms.md`:
    ```
    | [topic-name] | [domain] | New domain — needs glossary pass before translating |
    ```
    Do not do a full glossary pass here. Just flag it.
-5. Ask: "Want to dive into any of the proposed sub-topics next?"
+6. Ask: "Want to dive into any of the proposed sub-topics next?"

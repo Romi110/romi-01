@@ -1,3 +1,8 @@
+---
+tags:
+  - nj
+---
+
 # Insurance Basics
 *What you actually need, what's oversold, and how to think about coverage without getting taken*
 

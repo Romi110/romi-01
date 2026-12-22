@@ -151,7 +151,7 @@ Before filing: send a certified letter demanding payment with a deadline. Many s
 - [finance/asset-protection.md](../finance/asset-protection.md) — LLC structure and piercing the corporate veil: the legal framework that makes entity separation work in practice
 - [finance/estate-planning-basics.md](../finance/estate-planning-basics.md) — wills, POAs, and healthcare proxies are legal documents; same reading discipline applies
 - [finance/starting-your-own-business.md](../finance/starting-your-own-business.md) — business formation involves significant legal documents: operating agreements, vendor contracts, IP assignments
-- [nj-homebuying-process.md](../nj-homebuying-process.md) — real estate is the highest-value legal context for most people; contract reading matters most here
+- [nj-homebuying-process.md](../nj/nj-homebuying-process.md) — real estate is the highest-value legal context for most people; contract reading matters most here
 
 ---
 

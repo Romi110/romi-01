@@ -36,11 +36,11 @@ Currently cross-pollinate works on two specific files. Extend it to run across t
 
 ### Health Check / Lint (`prompts/lint.md`)
 Extend beyond what `sync-docs.md` does:
-- Find files with broken cross-links (referenced file doesn't exist)
+- ~~Find files with broken cross-links~~ — done: `mkdocs build --strict` in CI now fails on them
 - Find concepts explained in multiple files that should be collapsed
-- Find `[ ]` CATALOG entries that have been implicitly covered in other files
+- Find `[ ]` CATALOG and BACKLOG entries that have been implicitly covered in other files
 - Surface orphaned files with no inbound links
-- Flag files over the 1500-word limit that should be split
+- Flag files over ~3500 words that aren't on the approved long files list in `CLAUDE.md`
 
 ### Spaced Repetition Export (`prompts/flashcards.md`)
 For any knowledge file, generate Anki-compatible flashcard markdown (front/back pairs for key concepts). The wiki is good for building understanding; flashcards are for retention. These two reinforce each other — write the file to understand, make cards to remember.

@@ -1,62 +1,57 @@
 # Consumerism Catalog
 
-*What exists and what's planned. `[x]` = written, `[ ]` = next.*
+*What exists and what's planned. `[x]` = written, `[ ]` = next (max 5 per domain; the rest wait in `BACKLOG.md`).*
 *Use `@prompts/deep-dive.md [topic]` to generate any file.*
 
 ---
 
-- [x] buy-it-for-life
-- [x] considered-luxuries
-- [x] consumerism-vs-health
-- [x] quality-life-upgrades
-- [x] resilience-buying
-- [x] repair-over-replace
-- [x] tools-worth-owning
-- [x] kitchen-equipment-fundamentals
-- [x] home-office-setup
-- [x] everyday-essentials
-- [x] everyday-carry
-- [x] home-gym-essentials
-- [x] outdoor-gear-bifl
-- [x] sleep-environment
-- [x] experiences-over-things
-- [x] fashion-brands
-- [x] lab-diamonds
-- [x] engagement-ring-guide
-- [x] custom-ring-design
-- [x] fine-jewelry-fundamentals
-- [x] designer-handbags
-- [ ] total-cost-of-ownership — Cost-per-use calculations, depreciation, repair vs replace math
-- [x] home-appliance-buying
-- [x] kitchen-knife-guide
-- [x] mattress-guide
-- [x] tv-buying-guide
-- [x] watch-basics
-- [x] camera-buying-guide
-- [x] chest-freezer-guide
-- [x] walking-shoe-guide
-- [x] insoles-and-orthotics-guide
+- [ ] audio-equipment — Headphones (open vs closed, planar vs dynamic), DAC/amp basics, what the spend curve looks like
 - [x] backpack-guide
-- [x] eyewear-guide
+- [x] base-layers-and-underwear
+- [x] buy-it-for-life
+- [x] camera-buying-guide
+- [ ] car-ownership-costs — True cost breakdown: depreciation, insurance, fuel, maintenance, financing — the math most people skip when they see a monthly payment
+- [x] chest-freezer-guide
 - [x] compression-and-recovery-wear
-- [x] wall-art-and-framing
+- [x] considered-luxuries
+- [x] considered-luxuries-home-and-desk
+- [x] consumerism-vs-health
+- [x] custom-ring-design
+- [x] designer-handbags
 - [x] e-reader-guide
+- [x] engagement-ring-guide
+- [x] everyday-carry
+- [x] everyday-essentials
+- [x] experiences-over-things
+- [x] eyewear-guide
+- [x] fabric-guide
+- [x] fashion-brands
+- [x] fine-jewelry-fundamentals
+- [x] fit-and-tailoring
 - [x] food-preservation-equipment
 - [x] generator-buying-guide
+- [x] home-air-quality
+- [x] home-appliance-buying
+- [x] home-gym-essentials
+- [x] home-office-setup
 - [x] home-water-filtration
-- [ ] car-ownership-costs — True cost breakdown: depreciation, insurance, fuel, maintenance, financing — the math most people skip when they see a monthly payment
-- [ ] audio-equipment — Headphones (open vs closed, planar vs dynamic), DAC/amp basics, what the spend curve looks like
+- [x] insoles-and-orthotics-guide
 - [ ] intentional-buying — Need vs want, delay tactics, one-in-one-out rule
-- [ ] product-care-and-maintenance — Cast iron, leather, boots, merino, carbon steel, waxed canvas care
-- [ ] buying-used-and-vintage — eBay, estate sales, Poshmark — finding BIFL-quality secondhand
-- [ ] fragrance-guide — EDT vs EDP, fragrance families, how to sample and evaluate, longevity on skin, building a small intentional collection
-- [ ] home-security-buying — Camera systems (local NVR vs cloud), alarm systems, smart locks, motion lighting — the buying guide for physical home security
-- [ ] bike-fit-and-saddle-guide — Saddle selection, frame/stem sizing, contact-point adjustment for comfort and injury prevention — the walking-shoe-guide pattern applied to cycling, connects to sports/cycling
-- [ ] hearing-protection-guide — Earplugs and earmuffs for lawn equipment, shooting, and loud environments — NRR ratings, when foam vs electronic muffs, an unaddressed health-support gap
-- [ ] sock-guide — Moisture-wicking, blister prevention, merino vs synthetic, cushioning zones for daily and hiking use — distinct from compression-and-recovery-wear's circulatory focus
-- [ ] posture-corrector-guide — What the evidence actually shows on wearable posture devices vs. active mobility/strength work — an evidence-vs-marketing companion to compression-and-recovery-wear
-- [x] wardrobe-building
-- [x] fabric-guide
-- [x] fit-and-tailoring
+- [x] kitchen-equipment-fundamentals
+- [x] kitchen-knife-guide
+- [x] lab-diamonds
 - [x] laundry-and-stain-care
-- [x] base-layers-and-underwear
+- [x] mattress-guide
+- [x] outdoor-gear-bifl
+- [ ] product-care-and-maintenance — Cast iron, leather, boots, merino, carbon steel, waxed canvas care
+- [x] quality-life-upgrades
+- [x] repair-over-replace
+- [x] resilience-buying
+- [x] sleep-environment
+- [x] tools-worth-owning
+- [ ] total-cost-of-ownership — Cost-per-use calculations, depreciation, repair vs replace math
+- [x] tv-buying-guide
+- [x] walking-shoe-guide
+- [x] wall-art-and-framing
+- [x] wardrobe-building
+- [x] watch-basics

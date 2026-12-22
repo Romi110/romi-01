@@ -16,8 +16,8 @@ The user will specify:
 
 Before translating anything into Hindi, read these three files in full. They eliminate all re-derivation cost:
 
-1. **`context/hindi-style.md`** — register, script decisions, how to handle English terms, punctuation, sentence structure
-2. **`context/hindi-glossary.md`** — canonical translations for ~150 recurring terms across all wiki domains. Use these verbatim — do not coin your own translations for listed terms. Includes standard section header translations and status checkbox translations.
+1. **`hindi/context/hindi-style.md`** — register, script decisions, how to handle English terms, punctuation, sentence structure
+2. **`hindi/context/hindi-glossary.md`** — canonical translations for ~150 recurring terms across all wiki domains. Use these verbatim — do not coin your own translations for listed terms. Includes standard section header translations and status checkbox translations.
 3. **`hindi/context/reference.md`** — a complete worked example showing correct style, register, and terminology in practice. Match this.
 
 ## How to Translate
@@ -25,7 +25,7 @@ Before translating anything into Hindi, read these three files in full. They eli
 **Translate the content, not the structure.** Every heading, paragraph, list item, and table cell should be translated. Do not translate:
 - File paths in links (keep `[japan-history.md](japan-history.md)` link paths as-is — they still point to the English source)
 - Code blocks, CLI commands, or technical strings
-- Proper nouns per the style guide (names of people, places, organizations — see `context/hindi-style.md`)
+- Proper nouns per the style guide (names of people, places, organizations — see `hindi/context/hindi-style.md`)
 - Frontmatter keys if any exist
 
 **Translate link display text.** If a link is `[networking-fundamentals.md](networking-fundamentals.md)`, translate the display text but keep the path unchanged.
@@ -48,7 +48,7 @@ Other languages (Spanish, Japanese, etc.) follow the same pattern: `knowledge/[l
 
 ## Steps
 
-1. **If translating to Hindi**, read `context/hindi-style.md`, `context/hindi-glossary.md`, and `hindi/context/reference.md` before proceeding.
+1. **If translating to Hindi**, read `hindi/context/hindi-style.md`, `hindi/context/hindi-glossary.md`, and `hindi/context/reference.md` before proceeding.
 
 2. **Identify files.** If the user named a folder or said "all," list all `.md` files in scope. Confirm with the user if the count is large (>10 files) before proceeding.
 
@@ -58,12 +58,13 @@ Other languages (Spanish, Japanese, etc.) follow the same pattern: `knowledge/[l
    - Read the source file
    - Translate the complete content
    - Save to the mirrored path under the language folder
+   - **Fix relative links for the extra folder depth.** The translation sits one level deeper (`knowledge/hindi/cooking/x.md` vs `knowledge/cooking/x.md`). Point each link at the Hindi translation if one exists, otherwise at the English original (e.g. `food-science.md` → `../../cooking/food-science.md`). Keep file names in English — never translate them. `mkdocs build --strict` fails on broken links.
    - Confirm each file saved
 
 5. **After completing all files**:
    - Report how many files were translated and the output folder
    - Add each new file to `knowledge/hindi/index.md` under the appropriate domain heading
-   - For any term you coined that wasn't in `context/hindi-glossary.md`, append it to `hindi/context/pending-terms.md` using this format:
+   - For any term you coined that wasn't in `hindi/context/hindi-glossary.md`, append it to `hindi/context/pending-terms.md` using this format:
      ```
      | [English term] | [Hindi used] | [source file] | [notes] |
      ```
@@ -74,7 +75,7 @@ Other languages (Spanish, Japanese, etc.) follow the same pattern: `knowledge/[l
 
 User: `@prompts/translate.md translate knowledge/history/japan-history.md to Hindi`
 
-→ Reads `context/hindi-style.md`, `context/hindi-glossary.md`, `hindi/context/reference.md`
+→ Reads `hindi/context/hindi-style.md`, `hindi/context/hindi-glossary.md`, `hindi/context/reference.md`
 → Reads `knowledge/history/japan-history.md`
 → Translates full content to Hindi following style guide and glossary
 → Saves to `knowledge/hindi/history/japan-history.md`

@@ -125,7 +125,7 @@ This is practical for reading others: don't expect someone to "grow out of" thei
 - [psychology/psychology-overview.md](psychology-overview.md) — the field-wide context for where personality fits
 - [psychology/attachment-theory.md](attachment-theory.md) — attachment style is shaped by early experience interacting with baseline personality; neuroticism and agreeableness are particularly relevant
 - [psychology/social-psychology.md](social-psychology.md) — personality traits predict how individuals respond to social pressure and group dynamics
-- [mind/identity-and-behavior.md](../mind/identity-and-behavior.md) — identity change and behavioral change, which builds on understanding what traits are vs. what behaviors can be modified
+- [mind/identity-and-behavior.md](../identity-and-behavior.md) — identity change and behavioral change, which builds on understanding what traits are vs. what behaviors can be modified
 
 ## Status
 - [x] Initial file written

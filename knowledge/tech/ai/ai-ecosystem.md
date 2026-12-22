@@ -143,7 +143,7 @@ This isn't just philosophy — it affects how models behave. Claude is more like
 - [how-claude-works.md](./how-claude-works.md) — one specific model (Claude) examined in depth: transformer architecture, context windows, hallucination, RLHF
 - [building-with-claude-api.md](./building-with-claude-api.md) — translating ecosystem knowledge into code: how to call these models programmatically
 - [claude-code-workflow.md](./claude-code-workflow.md) — how one specific AI tool (Claude Code) fits into a development workflow
-- [prompt-engineering.md](../meta/prompt-engineering.md) — working effectively with any LLM requires understanding how prompts shape output
+- [prompt-engineering.md](../../meta/prompt-engineering.md) — working effectively with any LLM requires understanding how prompts shape output
 
 ## Sub-Topics to Explore
 - [ ] open-source-llm-landscape — LLaMA, Mistral, Phi, Falcon in depth: where to get them, how to run them, when to use them over closed APIs

@@ -127,7 +127,7 @@ Not everything should be AI-generated. Write the code yourself when:
 - [claude-code-workflow.md](./claude-code-workflow.md) — the terminal-and-agent layer; Claude Code handles multi-step and repo-level tasks that Cursor doesn't
 - [building-with-claude-api.md](./building-with-claude-api.md) — when you're building AI-powered tools rather than using AI to write code
 - [ai-productivity-stack.md](./ai-productivity-stack.md) — how Cursor fits into the broader daily tool stack
-- [ai-job-market.md](./ai-job-market.md) — how these tool shifts are reshaping the software engineering role and hiring
+- [ai-job-market.md](../../career/ai-job-market.md) — how these tool shifts are reshaping the software engineering role and hiring
 
 ## Status
 - [ ] Initial file written

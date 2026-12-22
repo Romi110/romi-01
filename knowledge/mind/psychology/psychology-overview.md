@@ -123,10 +123,10 @@ No trait operates in isolation. Conscientiousness predicts performance across do
 
 ## Connections
 
-- [mind/identity-and-behavior.md](../mind/identity-and-behavior.md) — self-concept and behavior change, from a practical self-improvement angle; psychology provides the scientific foundation under this
-- [mind/habit-design.md](../mind/habit-design.md) — habit loops and cue-routine-reward are applied behavioral psychology
-- [mind/mental-models.md](../mind/mental-models.md) — cognitive biases and heuristics are covered in that file; the cognitive-psychology.md here provides the theory behind them
-- [philosophy/stoicism.md](../philosophy/stoicism.md) — Stoicism is practical psychology in many respects; understanding the psychological mechanisms behind emotional regulation connects both domains
+- [mind/identity-and-behavior.md](../identity-and-behavior.md) — self-concept and behavior change, from a practical self-improvement angle; psychology provides the scientific foundation under this
+- [mind/habit-design.md](../habit-design.md) — habit loops and cue-routine-reward are applied behavioral psychology
+- [mind/mental-models.md](../mental-models.md) — cognitive biases and heuristics are covered in that file; the cognitive-psychology.md here provides the theory behind them
+- [philosophy/stoicism.md](../../philosophy/stoicism.md) — Stoicism is practical psychology in many respects; understanding the psychological mechanisms behind emotional regulation connects both domains
 
 ## Status
 - [x] Initial file written

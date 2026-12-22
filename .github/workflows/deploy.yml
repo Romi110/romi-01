@@ -31,7 +31,8 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - run: mkdocs build --site-dir public
+      # --strict fails the deploy on broken links; links to planned topics are handled by hooks/site_hooks.py
+      - run: mkdocs build --strict --site-dir public
 
       - uses: actions/upload-pages-artifact@v3
         with:
